@@ -796,11 +796,6 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <div class="barchart">
           <p class="bar-name" style="margin-bottom:2px">Fuel economy, before and after dosing <span>km/L · OBD2</span></p>
           <div class="bar-row">
-            <p class="bar-name">SM6 (LPG), 260,000 km <span>same log, stock baseline → re-dose</span></p>
-            <div class="bar-line"><em>before</em><span class="bar-track"><span class="bar-fill" style="width:44.5%"></span></span><b>9.8</b></div>
-            <div class="bar-line"><em>after</em><span class="bar-track"><span class="bar-fill after" style="width:77%"></span></span><b>17.0</b></div>
-          </div>
-          <div class="bar-row">
             <p class="bar-name">One month of logging <span>same driver, same pattern</span></p>
             <div class="bar-line"><em>before</em><span class="bar-track"><span class="bar-fill" style="width:74.1%"></span></span><b>16.3–18</b></div>
             <div class="bar-line"><em>after</em><span class="bar-track"><span class="bar-fill after" style="width:93.2%"></span></span><b>20.5–22.1</b></div>
@@ -809,10 +804,10 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         </div>
         <div>
           <div class="note-box" style="margin-top:0">
-            <b>How the bars are drawn.</b> Bar length is proportional to the published value, scaled to 22 km/L. For a published range, the bar starts at the lower figure. These are two vehicles and two logs, not a fleet average — the point is that the same car, measured before and after on the same route, moved.
+            <b>How the bars are drawn.</b> Bar length is proportional to the published value, scaled to 22 km/L. For a published range, the bar starts at the lower figure. This is a single vehicle and a single log, not a fleet average — the point is that the same car, measured before and after on the same route, moved.
           </div>
           <div class="note-box">
-            <b>Engine load, same log.</b> On the SM6, engine load was 34.5% before dosing and 7.8% after — a fall of 26.7 percentage points, recorded in the same OBD2 log as the 9.8 → 17.0 km/L and 99 → 86 °C.
+            <b>Engine load, same log.</b> On the SM6, engine load was 34.5% before dosing and 7.8% after — a fall of 26.7 percentage points, recorded in the same OBD2 log as the 99 → 86 °C coolant record.
           </div>
         </div>
       </div>
@@ -846,15 +841,8 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <b>The shift, stated in one line.</b> Under Korean road-test and dynamometer conditions, operating temperature moved down from the 90 °C band and stabilised in the 80 °C band. The 89 → 83 °C and 99 → 86 °C records above are examples of that shift on individual vehicles; they are not a promise for another vehicle or another duty cycle.
       </div>
 
-      <div class="group-head reveal"><h3>Fuel economy and engine load</h3><span>OBD2 and dash display · 4 records</span></div>
+      <div class="group-head reveal"><h3>Fuel economy and engine load</h3><span>OBD2 and dash display · 3 records</span></div>
       <div class="records">
-        <article class="record reveal">
-          <p class="record-val">9.8 <small>→</small> 17.0 <small>km/L</small></p>
-          <p class="record-label">Same car, same log: engine load 34.5% → 7.8%</p>
-          <p class="record-meta">SM6 (LPG), 260,000 km. Economy, load and coolant temperature were recorded in one log, on the baseline and after re-dose.</p>
-          <dl class="record-facts"><dt>Instrument</dt><dd>Inpocar OBD2</dd><dt>Date</dt><dd>2026-11-06</dd></dl>
-          <a class="record-src" href="https://blog.naver.com/katu13/224467072088" target="_blank" rel="noopener">Source post ↗</a>
-        </article>
         <article class="record reveal">
           <p class="record-val">16.3–18 <small>→</small> 20.5–22.1 <small>km/L</small></p>
           <p class="record-label">One month of logging, same driver</p>
@@ -1548,21 +1536,21 @@ var BT_KO = {
  "Limit 20%": "기준 20%",
  "Discovery Sport 2.0D, 99,268 km, inspection.": "디스커버리 스포츠 2.0D, 99,268 km, 정기검사.",
  "Fuel economy, before and after dosing": "연비, 투입 전후",
- "same log, stock baseline → re-dose": "동일 로그, 순정 기준값 → 재투입",
  "before": "투입 전",
  "after": "투입 후",
  "One month of logging": "1개월 로깅",
  "same driver, same pattern": "동일 운전자, 동일 주행 패턴",
  "How the bars are drawn.": "막대를 그린 방식.",
- "Bar length is proportional to the published value, scaled to 22 km/L. For a published range, the bar starts at the lower figure. These are two vehicles and two logs, not a fleet average — the point is that the same car, measured before and after on the same route, moved.": "막대 길이는 공개된 값에 비례하며 22 km/L를 기준으로 눈금을 잡았습니다. 범위로 공개된 값은 낮은 쪽 수치에서 시작합니다. 이것은 두 대의 차량과 두 개의 로그이며 차량군 평균이 아닙니다. 같은 차를 같은 경로에서 전후로 측정했을 때 값이 움직였다는 것이 핵심입니다.",
  "Engine load, same log.": "엔진 부하, 동일 로그.",
- "On the SM6, engine load was 34.5% before dosing and 7.8% after — a fall of 26.7 percentage points, recorded in the same OBD2 log as the 9.8 → 17.0 km/L and 99 → 86 °C.": "SM6에서 엔진 부하는 투입 전 34.5%, 투입 후 7.8%였습니다. 26.7%포인트 하락이며, 9.8 → 17.0 km/L, 99 → 86 °C와 같은 OBD2 로그에 기록된 값입니다.",
  "OBD2 · 3 records": "OBD2 · 3건",
  "Coolant peak, stock baseline and after re-dose": "냉각수 최고온도, 순정 기준값과 재투입 후",
  "SM6 (LPG), 260,000 km. Circuit flushed and refilled with no additive to establish the baseline, then re-dosed. 86 °C held at 100 km/h and 1,862 rpm.": "SM6(LPG), 260,000 km. 기준값을 잡기 위해 냉각 시스템을 세척하고 첨가제 없이 새로 채운 뒤, 다시 투입했습니다. 100 km/h·1,862 rpm에서 86 °C를 유지했습니다.",
  "Instrument": "계기",
  "Date": "날짜",
  "Source post ↗": "원문 글 ↗",
+ "OBD2 and dash display · 3 records": "OBD2 및 계기판 · 3건",
+ "Bar length is proportional to the published value, scaled to 22 km/L. For a published range, the bar starts at the lower figure. This is a single vehicle and a single log, not a fleet average — the point is that the same car, measured before and after on the same route, moved.": "막대 길이는 공개된 값에 비례하며 22 km/L를 기준으로 눈금을 잡았습니다. 범위로 공개된 값은 낮은 쪽 수치에서 시작합니다. 이것은 한 대의 차량과 하나의 로그이며 차량군 평균이 아닙니다. 같은 차를 같은 경로에서 전후로 측정했을 때 값이 움직였다는 것이 핵심입니다.",
+ "On the SM6, engine load was 34.5% before dosing and 7.8% after — a fall of 26.7 percentage points, recorded in the same OBD2 log as the 99 → 86 °C coolant record.": "SM6에서 엔진 부하는 투입 전 34.5%, 투입 후 7.8%였습니다. 26.7%포인트 하락이며, 99 → 86 °C 냉각수 기록과 같은 OBD2 로그에 기록된 값입니다.",
  "Coolant under load, before and after dosing": "부하 상태 냉각수, 투입 전후",
  "One month of logging in the same driver's driving pattern. The post does not name the vehicle or model year.": "동일 운전자의 주행 패턴으로 1개월간 로깅했습니다. 원문 글에는 차량과 연식이 밝혀져 있지 않습니다.",
  "OBD2 scanner": "OBD2 스캐너",
@@ -1571,9 +1559,6 @@ var BT_KO = {
  "The shift, stated in one line.": "한 줄로 정리한 변화.",
  "Under Korean road-test and dynamometer conditions, operating temperature moved down from the 90 °C band and stabilised in the 80 °C band. The 89 → 83 °C and 99 → 86 °C records above are examples of that shift on individual vehicles; they are not a promise for another vehicle or another duty cycle.": "한국 도로 시험·다이나모 조건에서 작동 온도는 90 °C대에서 80 °C대로 내려가 안정되었습니다. 위의 89 → 83 °C, 99 → 86 °C 기록은 개별 차량에서 나타난 그 변화의 예시이며, 다른 차량이나 다른 운전 조건에 대한 약속이 아닙니다.",
  "Fuel economy and engine load": "연비와 엔진 부하",
- "OBD2 and dash display · 4 records": "OBD2 및 계기판 · 4건",
- "Same car, same log: engine load 34.5% → 7.8%": "같은 차, 같은 로그: 엔진 부하 34.5% → 7.8%",
- "SM6 (LPG), 260,000 km. Economy, load and coolant temperature were recorded in one log, on the baseline and after re-dose.": "SM6(LPG), 260,000 km. 연비·부하·냉각수 온도를 기준값 측정 시와 재투입 후에 같은 로그로 기록했습니다.",
  "One month of logging, same driver": "1개월 로깅, 동일 운전자",
  "Same driving pattern before and after dosing, over one month. The post states that the driver was driving with economy in mind during the period.": "투입 전후 한 달간 같은 주행 패턴이었습니다. 원문 글에는 해당 기간에 운전자가 연비를 의식하며 주행했다고 적혀 있습니다.",
  "Grandeur IG 2.4 petrol, air conditioning on": "그랜저 IG 2.4 가솔린, 에어컨 작동",
