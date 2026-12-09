@@ -379,8 +379,10 @@ td strong{color:var(--ink);font-weight:600}
 /* Korean-edition document card and inline link (shown only on the Korean page) */
 .ko-doc{display:none}
 html[lang="ko"] .ko-doc{display:flex}
+html[lang="ko"] .en-doc{display:none}
 .dl-row a.ko-doc-link{display:none}
 html[lang="ko"] .dl-row a.ko-doc-link{display:inline-flex}
+html[lang="ko"] .dl-row a.en-doc-link{display:none}
 
 /* product block */
 .prod-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(14px,2vw,20px);align-items:stretch}
@@ -910,10 +912,13 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       </div>
 
       <div class="dl-row reveal">
-        <a href="files/MagicCarPlus_Measured_Facts_EN.pdf">Measured facts · 7 pages</a>
-        <a href="files/MagicCarPlus_Technical_Briefing_EN.pdf">Technical briefing · 6 pages</a>
+        <a class="en-doc-link" href="files/MagicCarPlus_Measured_Facts_EN.pdf">Measured facts · 7 pages</a>
+        <a class="en-doc-link" href="files/MagicCarPlus_Technical_Briefing_EN.pdf">Technical briefing · 6 pages</a>
+        <a class="en-doc-link" href="files/MagicCarPlus_B2B_OnePager.pdf">B2B one-pager · 1 page</a>
+        <a class="ko-doc-link" href="files/MagicCarPlus_Measured_Facts_KO.pdf">Measured facts (Korean) · 7 pages</a>
         <a class="ko-doc-link" href="files/MagicCarPlus_Technical_Briefing_KO.pdf">Technical briefing (Korean) · 6 pages</a>
-        <a href="files/MagicCarPlus_B2B_OnePager.pdf">B2B one-pager · 1 page</a>
+        <a class="ko-doc-link" href="files/MagicCarPlus_B2B_OnePager_KO.pdf">B2B one-pager (Korean) · 1 page</a>
+        <a class="ko-doc-link" href="files/MagicCarPlus_Usage_Guide_KO.pdf">Usage guide (Korean) · 2 pages</a>
       </div>
 
       <figure class="banner banner-sub reveal">
@@ -1212,6 +1217,14 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       </div>
 
       <div class="docs">
+        <a class="doc ko-doc" href="files/MagicCarPlus_B2B_OnePager_KO.pdf">
+          <div class="doc-img"><img src="img/doc-onepager-ko.jpg" alt="First page of the Korean B2B one-pager" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>B2B one-pager (Korean)</b><span>1 page · Korean edition</span>
+            <p>The product, the three core engineering points and what we are looking for, on one side, in Korean.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
         <a class="doc ko-doc" href="files/MagicCarPlus_Technical_Briefing_KO.pdf">
           <div class="doc-img"><img src="img/doc-briefing-ko.jpg" alt="First page of the Korean technical briefing" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
@@ -1220,7 +1233,23 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
-        <a class="doc reveal" href="files/MagicCarPlus_B2B_OnePager.pdf">
+        <a class="doc ko-doc" href="files/MagicCarPlus_Measured_Facts_KO.pdf">
+          <div class="doc-img"><img src="img/doc-measured-ko.jpg" alt="First page of the Korean measured facts document" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>Measured facts (Korean)</b><span>7 pages · Korean edition</span>
+            <p>Every published measurement in Korean, each with the vehicle, the conditions, the instrument, the date and a link to the post.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
+        <a class="doc ko-doc" href="files/MagicCarPlus_Usage_Guide_KO.pdf">
+          <div class="doc-img"><img src="img/doc-usage-ko.jpg" alt="First page of the Korean usage guide" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>Usage guide (Korean)</b><span>2 pages · Korean edition</span>
+            <p>The workshop guide in Korean: dose by system, injection sequence, the pre-injection check and what the driver should expect.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
+        <a class="doc en-doc reveal" href="files/MagicCarPlus_B2B_OnePager.pdf">
           <div class="doc-img"><img src="img/doc-onepager.jpg" alt="First page of the Magic Car Plus B2B one-pager" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
             <b>B2B one-pager</b><span>1 page · for a first approach</span>
@@ -1228,7 +1257,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
-        <a class="doc reveal" href="files/MagicCarPlus_Technical_Briefing_EN.pdf">
+        <a class="doc en-doc reveal" href="files/MagicCarPlus_Technical_Briefing_EN.pdf">
           <div class="doc-img"><img src="img/doc-briefing.jpg" alt="First page of the technical briefing" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
             <b>Technical briefing</b><span>6 pages · for engineers</span>
@@ -1236,7 +1265,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
-        <a class="doc reveal" href="files/MagicCarPlus_Measured_Facts_EN.pdf">
+        <a class="doc en-doc reveal" href="files/MagicCarPlus_Measured_Facts_EN.pdf">
           <div class="doc-img"><img src="img/doc-measured.jpg" alt="First page of the measured facts document" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
             <b>Measured facts</b><span>7 pages · with source links</span>
@@ -1244,7 +1273,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
-        <a class="doc reveal" href="files/MagicCarPlus_Usage_Guide_EN.pdf">
+        <a class="doc en-doc reveal" href="files/MagicCarPlus_Usage_Guide_EN.pdf">
           <div class="doc-img"><img src="img/doc-usage.jpg" alt="First page of the usage guide" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
             <b>Usage guide</b><span>2 pages · for the workshop</span>
@@ -1751,17 +1780,17 @@ var BT_KO = {
  "Evaluations and pilots are arranged directly from here.": "평가와 파일럿은 이곳에서 직접 진행합니다.",
  "11 — Documents": "11 — 문서",
  "The files behind this page.": "이 페이지의 근거 문서.",
- "Everything on this page is also available as a document a buyer can forward internally, print, or hand to a workshop. All are English, all carry the same conditions and the same limits as the page.": "이 페이지의 모든 내용은 내부 공유, 인쇄, 정비소 전달에 쓸 수 있는 문서로도 제공됩니다. 영문 문서 4종이 이 페이지와 같은 조건과 같은 한계를 담고 있고, 엔지니어용 6쪽 기술 브리핑은 한국어판도 함께 제공합니다.",
+ "Everything on this page is also available as a document a buyer can forward internally, print, or hand to a workshop. All are English, all carry the same conditions and the same limits as the page.": "이 페이지의 모든 내용은 내부 공유, 인쇄, 정비소 전달에 쓸 수 있는 문서로도 제공됩니다. 한국어 화면에서는 한국어 문서 4종(원페이저·기술 브리핑·실측 자료·사용 가이드)이 이 페이지와 같은 조건과 같은 한계를 담고 있습니다.",
  "B2B one-pager": "B2B 원페이저",
  "1 page · for a first approach": "1쪽 · 첫 접촉용",
  "The product, the three core engineering points and what we are looking for, on one side.": "제품, 세 가지 핵심 공학 포인트, 저희가 찾는 파트너를 한 장에 담았습니다.",
  "Open PDF ↗": "PDF 열기 ↗",
  "Technical briefing": "기술 브리핑",
  "6 pages · for engineers": "6쪽 · 엔지니어용",
- "Technical briefing (Korean)": "기술 브리핑 (한국어판)",
+ "Technical briefing (Korean)": "기술 브리핑",
  "6 pages · Korean edition": "6쪽 · 한국어판",
  "The same six-page briefing written in Korean, for domestic workshops, distributors and buyers who want the engineering detail in their own language.": "같은 6쪽 기술 브리핑을 한국어로 옮긴 판입니다. 국내 정비소와 유통사, 기술 내용을 우리말로 확인하려는 구매자용입니다.",
- "Technical briefing (Korean) · 6 pages": "기술 브리핑 (한국어판) · 6쪽",
+ "Technical briefing (Korean) · 6 pages": "기술 브리핑 · 6쪽",
  "Comparison with IAT/OAT/HOAT, the thermal mechanism, scope and limits, dosing and the OBD2 protocol.": "IAT/OAT/HOAT 비교, 열적 메커니즘, 적용 범위와 한계, 투입량, OBD2 프로토콜.",
  "Measured facts": "실측 자료",
  "7 pages · with source links": "7쪽 · 출처 링크 포함",
@@ -1850,6 +1879,18 @@ var BT_KO = {
  "Yes — an OBD2 scanner and a fixed route are enough. Log fuel economy, coolant temperature and any readable emissions PID for at least two weeks, or 600 km, before; inject and circulate 70–100 km; then repeat the same log on the same route for 2–4 weeks, and 4–8 weeks for the full evaluation. The full protocol is in the technical briefing, and we will send the record sheet.": "가능합니다. OBD2 스캐너와 정해진 경로면 충분합니다. 투입 전 최소 2주(또는 600 km) 동안 연비, 냉각수 온도, 읽을 수 있는 배출 관련 PID를 기록하고, 투입 후 70~100 km 순환시킨 다음 같은 경로에서 같은 로깅을 2~4주, 본격 평가는 4~8주 반복합니다. 전체 프로토콜은 기술 브리핑에 있으며 기록지도 보내 드립니다.",
  "You measure ten vehicles — or one loop — unchanged, for at least two weeks, or 600 km.": "차량 10대, 또는 냉각 설비 1기를 아무것도 하지 않은 상태로 최소 2주(또는 600 km) 측정합니다.",
  "wall temperature uniform": "벽면 온도 균일화",
+ "B2B one-pager (Korean)": "B2B 원페이저",
+ "1 page · Korean edition": "1쪽 · 한국어판",
+ "The product, the three core engineering points and what we are looking for, on one side, in Korean.": "제품과 세 가지 핵심 공학 포인트, 저희가 찾는 파트너를 한 장에 담은 한국어판입니다.",
+ "Measured facts (Korean)": "실측 자료",
+ "7 pages · Korean edition": "7쪽 · 한국어판",
+ "Every published measurement in Korean, each with the vehicle, the conditions, the instrument, the date and a link to the post.": "공개된 실측 기록을 한글로 정리했습니다. 항목마다 차량·조건·계기·날짜와 원문 링크를 붙였습니다.",
+ "Usage guide (Korean)": "사용 가이드",
+ "2 pages · Korean edition": "2쪽 · 한국어판",
+ "The workshop guide in Korean: dose by system, injection sequence, the pre-injection check and what the driver should expect.": "정비사를 위한 사용 가이드 한글판입니다. 계통별 용량, 주입 순서, 주입 전 점검, 운전자가 기대할 변화를 담았습니다.",
+ "Measured facts (Korean) · 7 pages": "실측 자료 · 7쪽",
+ "B2B one-pager (Korean) · 1 page": "B2B 원페이저 · 1쪽",
+ "Usage guide (Korean) · 2 pages": "사용 가이드 · 2쪽",
  "html:addr": "<b>제조·사무실</b>\n            비즈탱크 주식회사<br>\n            충청남도 아산시 탕정면 용머리길 16<br>\n            더 콜럼버스 지식산업센터 1차 504호<br>\n            대한민국"
 };
 var BT_KO_ATTR = {
@@ -1869,7 +1910,10 @@ var BT_KO_ATTR = {
  "Hydraulic excavator working on a construction site": "건설 현장에서 작업하는 굴착기",
  "Rooftop chiller plant with closed-loop pipework": "옥상 냉동기 설비와 폐쇄형 배관",
  "Magic Car Plus 300 ml banner: cooling is decided in the boundary layer": "매직카플러스 300 ml 배너: 냉각은 경계층에서 결정됩니다",
- "Measured record banner: coolant temperature from the 90s into the 80s °C, 99 to 86 °C on an SM6 LPG": "실측 기록 배너: 냉각수 온도 90 °C대에서 80 °C대로, SM6(LPG) 99 → 86 °C"
+ "Measured record banner: coolant temperature from the 90s into the 80s °C, 99 to 86 °C on an SM6 LPG": "실측 기록 배너: 냉각수 온도 90 °C대에서 80 °C대로, SM6(LPG) 99 → 86 °C",
+ "First page of the Korean B2B one-pager": "한국어판 B2B 원페이저 첫 페이지",
+ "First page of the Korean measured facts document": "한국어판 실측 자료 첫 페이지",
+ "First page of the Korean usage guide": "한국어판 사용 가이드 첫 페이지"
 };
 var BT_META = {
  "title": "비즈탱크 · 매직카플러스 — 폐쇄형 열 시스템용 냉각수 첨가제",
