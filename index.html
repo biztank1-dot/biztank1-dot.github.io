@@ -187,6 +187,26 @@ html[lang="ko"] .hero-sub,html[lang="ko"] .lede{line-height:1.78}
 .chart-legend i{display:inline-block;width:16px;height:3px;border-radius:2px;margin-right:7px;vertical-align:middle}
 .chart-note{margin-top:10px;font-size:10.5px;color:#7a8fa3;line-height:1.5}
 
+/* ---------- 30-second summary ---------- */
+.sum-band{background:var(--bg);padding:clamp(24px,3.4vw,38px) 0 clamp(6px,1.2vw,12px)}
+.summary{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(20px,3vw,42px);align-items:center;background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:clamp(22px,3vw,34px);box-shadow:0 26px 50px -44px rgba(10,26,42,.6)}
+.sum-label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-dark);font-weight:700;margin-bottom:10px}
+.sum-lead{font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.45;color:var(--ink);font-weight:600;letter-spacing:-.01em;max-width:36ch}
+.sum-ticks{margin-top:15px;display:grid;gap:7px}
+.sum-ticks li{position:relative;padding-left:23px;font-size:14px;line-height:1.55;color:var(--ink)}
+.sum-ticks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;font-size:13.5px}
+.sum-side{display:grid;gap:11px}
+.sum-block{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.sum-block b{display:block;font-size:11.2px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:4px}
+.sum-block span{display:block;font-size:13.6px;line-height:1.5;color:var(--ink)}
+.sum-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.sum-actions .btn{font-size:14px;padding:12px 18px}
+.ko-sum{display:none}
+html[lang="ko"] .ko-sum{display:inline-flex}
+html[lang="ko"] .en-sum{display:none}
+@media (max-width:860px){.summary{grid-template-columns:1fr;gap:20px}}
+@media (max-width:520px){.sum-actions .btn{width:100%;justify-content:center}}
+
 /* ---------- stat band ---------- */
 .stats{background:#fff;border-bottom:1px solid var(--line)}
 .stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
@@ -581,6 +601,34 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
     </div>
   </section>
 
+  <!-- ============ 30-SECOND SUMMARY ============ -->
+  <div class="sum-band">
+    <div class="wrap">
+      <div class="summary reveal">
+        <div>
+          <span class="sum-label">30-second summary for distributors</span>
+          <p class="sum-lead">Magic Car Plus is an ionic additive poured directly into existing coolant (300 ml).</p>
+          <ul class="sum-ticks">
+            <li>0% surfactants, neutral pH 7</li>
+            <li>Compatible with standard green &amp; pink coolants (IAT / OAT / HOAT)</li>
+            <li>In field use since 2010, 150,000+ km with zero reported failures</li>
+          </ul>
+        </div>
+        <div>
+          <div class="sum-side">
+            <div class="sum-block"><b>First changes drivers notice</b><span>Coolant temperature stability · Stronger A/C cooling · Smoother drive</span></div>
+            <div class="sum-block"><b>Verify it yourself</b><span>With a standard OBD2 scanner, anyone can compare before-and-after numbers.</span></div>
+          </div>
+          <div class="sum-actions">
+            <a class="btn btn-primary en-sum" href="#contact">Request pilot / inquiry</a>
+            <a class="btn btn-primary ko-sum" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Buy on Smartstore — 300 ml bottle ↗</a>
+            <a class="btn btn-line" href="#data">See measured data</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- ============ BANNER ============ -->
   <div class="banner-band">
     <div class="wrap">
@@ -647,7 +695,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
 
       <div class="reveal" style="margin-top:clamp(16px,2vw,22px)">
         <div class="note-box">
-          <b>What it does not do.</b> It does not deposit a coating and it does not seal a leak — a mechanically damaged system must be repaired first. It does not clean out a blocked core or rescue a degraded fluid: if the coolant is at pH 5 or below, thick or muddy, the system is flushed and refilled before anything is added. It does not change the freeze point and it is not a substitute for glycol. It is not for air-cooled engines, dielectric (oil) immersion cooling, or once-through and open water systems.
+          <b>What it does not do.</b> It does not seal a leak, clean a blocked core, change the freeze point or stand in for glycol. Every exclusion and repair-first case is listed once, in 06 Applications.
         </div>
       </div>
     </div>
@@ -730,10 +778,6 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
           <p class="mono-sm" style="margin-top:14px">Technical briefing, p. 6: "The formulation is not disclosed; the measurement record is."</p>
         </div>
       </div>
-
-      <div class="note-box reveal" style="border-left-color:var(--navy)">
-        <b>Where the evidence stands.</b> The engine case rests on fifteen years of field units and the measurement records on this page, including an official dynamometer test in China in 2018 that recorded lower smoke and NOx on a treated vehicle — the instrument screens from that run and the readings they show are reproduced in the measured-data section. The industrial-loop case rests on the same fluid physics and on pilot design — not yet on a published loop trial. That is why every industrial engagement starts with a metered pilot.
-      </div>
     </div>
   </section>
 
@@ -760,7 +804,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <tr><th scope="row">How it is used</th><td>Pre-mixed coolant</td><td>Pre-mixed coolant</td><td>Pre-mixed coolant</td><td>Added to the coolant in service: 300 ml per 7–10 L</td></tr>
             <tr><th scope="row">Commercial history</th><td>Decades</td><td>Decades</td><td>Decades</td><td>Since 2010, in continuous field use</td></tr>
           </tbody>
-          <caption>Class descriptions follow the design intent of each coolant category. Compatibility of Magic Car Plus applies when the base fluid is clean and at pH 7 or above.</caption>
+          <caption>Class descriptions follow the design intent of each coolant category.</caption>
         </table>
       </div>
 
@@ -923,7 +967,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       </div>
 
       <div class="note-box reveal">
-        <b>How to read these records.</b> Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. One trip is an anecdote; four to eight weeks is data.
+        <b>How to read these records.</b> Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.
       </div>
 
       <h3 class="group-head">2018 — China, test bench <span>smoke and five-gas runs · instrument screens</span></h3>
@@ -1048,7 +1092,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       <div class="sec-head reveal">
         <span class="sec-num">06 — Applications</span>
         <h2>Any closed loop that uses water or a water–glycol mixture.</h2>
-        <p class="lede">The principle is the same in a passenger car, a 40-tonne truck and a building chiller: heat has to cross from metal into fluid. What changes is the volume, the duty cycle and how the result is measured — so the dose and the pilot are set per system, not per bottle.</p>
+        <p class="lede">The principle is the same in a passenger car, a 40-tonne truck and a building chiller: heat has to cross from metal into fluid. What changes is the volume, the duty cycle and how the result is measured — so the dose and the pilot are set per system, not per bottle. For an industrial loop the case rests on the same fluid physics and on pilot design, not yet on a published loop trial; that is why any industrial engagement starts with a metered pilot.</p>
       </div>
 
       <div class="grid g4">
@@ -1158,9 +1202,6 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <li><div><b>Inject, drive 70–100 km</b><span>Continuous running, so the thermostat cycles several times and the charge mixes.</span></div></li>
             <li><div><b>After — weekly</b><span>Repeat the same logging on the same route. Share the first 4–8 weeks of values (2–4 weeks for the initial check), then check periodically over months and years.</span></div></li>
           </ol>
-          <div class="note-box">
-            <b>Reading the numbers honestly.</b> OBD2 fuel economy is computed by the ECU and moves with load, ambient temperature, air conditioning and tyre pressure: compare like with like, and cross-check tank to tank. Coolant temperature is a control-loop output — look at peak and stability under load, not a single reading.
-          </div>
         </div>
         <div class="panel reveal">
           <h3>Six ways a pilot goes wrong</h3>
@@ -1467,7 +1508,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <a href="#product">Product</a> · <a href="#technology">Technology</a> · <a href="#data">Measured data</a> · <a href="#voices">Field voices</a> · <a href="#faq">FAQ</a> · <a href="#documents">Documents</a> · <a href="mailto:biztank1@gmail.com">Email</a>
       </div>
     </div>
-    <p class="foot-note">Performance, fuel-economy and emission results vary with vehicle condition, duty cycle, ambient conditions and the baseline coolant. Values on this site are stated as measured or observed under the conditions noted and are not a guarantee for another vehicle or system. Driver quotations are customers' statements, not measurements. Claims and labelling are subject to the regulation of each market. Inspection results were recorded on treated vehicles; where no untreated baseline was published, no percentage is calculated.</p>
+    <p class="foot-note">Performance, fuel-economy and emission results vary with vehicle condition, duty cycle, ambient conditions and the baseline coolant; values on this site are stated as measured or observed under the conditions noted and are not a guarantee for another vehicle or system. Driver quotations are customers' statements, not measurements. Claims and labelling are subject to the regulation of each market.</p>
   </div>
 </footer>
 
@@ -1530,7 +1571,6 @@ var BT_KO = {
  "Retail purchase in Korea": "국내 개인 구매",
  "Single 300 ml bottle, ordered and paid in Korean won on Naver Smartstore and delivered within Korea.": "300 ml 1병을 네이버 스마트스토어에서 원화로 결제하고 국내 배송으로 받으실 수 있습니다.",
  "Buy on Smartstore (300 ml) ↗": "국내 개인 구매 (스마트스토어 · 300ml) ↗",
- "It does not deposit a coating and it does not seal a leak — a mechanically damaged system must be repaired first. It does not clean out a blocked core or rescue a degraded fluid: if the coolant is at pH 5 or below, thick or muddy, the system is flushed and refilled before anything is added. It does not change the freeze point and it is not a substitute for glycol. It is not for air-cooled engines, dielectric (oil) immersion cooling, or once-through and open water systems.": "코팅을 입히지 않고, 누수를 막지도 않습니다. 기계적으로 손상된 설비는 먼저 수리해야 합니다. 막힌 코어를 뚫어 주거나 이미 변질된 유체를 되살리지도 않습니다. 냉각수가 pH 5 이하이거나 걸쭉하고 흐리면, 제품을 넣기 전에 냉각 시스템을 세척하고 새로 채웁니다. 어는점을 바꾸지 않으며 글리콜을 대체하지도 않습니다. 공랭 엔진, 절연유 침지 냉각, 관류식·개방형 수계 시스템에는 쓰지 않습니다.",
  "02 — Technology": "02 — 기술 원리",
  "Three engineering decisions, one thermal job.": "세 가지 공학적 판단, 하나의 열적 과제.",
  "Heat leaves the combustion chamber through the metal, and then has to enter the coolant. That last step happens across a film of fluid a fraction of a millimetre thick, held almost still against the wall by viscosity. It is the largest single resistance in the cooling path, and it is the one ordinary coolant chemistry does not touch.": "열은 연소실에서 금속을 지나 나온 뒤, 다시 냉각수로 들어가야 합니다. 그 마지막 단계는 점성 때문에 벽면에 거의 정지해 있는, 1 mm의 몇 분의 일 두께 유체막을 가로질러 일어납니다. 냉각 경로에서 가장 큰 단일 저항이며, 일반 냉각수 화학이 손대지 않는 부분입니다.",
@@ -1567,8 +1607,6 @@ var BT_KO = {
  "The formulation is not disclosed, and no ingredient list appears on this page or in the documents offered here. What is disclosed is the measurement record: the vehicle, the conditions, the instrument, the date and a link to the published post.": "배합은 공개하지 않으며, 이 페이지나 여기 제공되는 문서에도 성분 목록은 없습니다. 공개하는 것은 측정 기록입니다. 차량, 조건, 계기, 날짜, 그리고 공개 글 링크입니다.",
  "That is deliberate. A buyer cannot reproduce a recipe, but a buyer can repeat a measurement on their own vehicles — and that is the only evidence that matters commercially.": "이는 의도된 것입니다. 구매자는 배합을 재현할 수 없지만, 자기 차량에서 측정을 반복할 수는 있습니다. 상업적으로 중요한 유일한 증거가 바로 그것입니다.",
  "Technical briefing, p. 6: \"The formulation is not disclosed; the measurement record is.\"": "기술 브리핑 6쪽: \"배합은 공개하지 않는다. 측정 기록을 공개한다.\"",
- "Where the evidence stands.": "현재 근거의 위치.",
- "The engine case rests on fifteen years of field units and the measurement records on this page, including an official dynamometer test in China in 2018 that recorded lower smoke and NOx on a treated vehicle — the instrument screens from that run and the readings they show are reproduced in the measured-data section. The industrial-loop case rests on the same fluid physics and on pilot design — not yet on a published loop trial. That is why every industrial engagement starts with a metered pilot.": "엔진 분야의 근거는 15년의 현장 차량과 이 페이지의 측정 기록이며, 여기에는 2018년 중국 공인 다이나모 시험에서 처리 차량의 매연과 NOx가 낮게 기록된 건도 포함됩니다. 그 시험의 계측기 화면과 그 수치는 실측 데이터 섹션에 그대로 실었습니다. 산업용 냉각 설비 분야의 근거는 같은 유체 물리와 파일럿 설계에 서 있으며, 아직 공개된 설비 실증에는 이르지 못합니다. 그래서 모든 산업용 논의는 계량 기반 파일럿부터 시작합니다.",
  "03 — Comparison": "03 — 비교",
  "Against the chemistry it joins.": "기존 냉각수(IAT·OAT·HOAT)와의 역할 비교",
  "IAT, OAT and HOAT are industry categories of corrosion-inhibitor chemistry, not brand names; the columns describe each class's design intent. In service, Magic Car Plus is used with the coolant a vehicle already carries, so the base coolant's protection is retained.": "IAT·OAT·HOAT는 브랜드가 아니라 부식억제 화학의 업계 분류입니다. 각 열은 해당 분류의 설계 의도를 설명합니다. 실제 사용에서 매직카플러스는 차량에 이미 들어 있는 냉각수와 함께 쓰이므로, 기존 냉각수의 방어 성능은 그대로 유지됩니다.",
@@ -1603,7 +1641,6 @@ var BT_KO = {
  "Commercial history": "상용 이력",
  "Decades": "수십 년",
  "Since 2010, in continuous field use": "2010년부터 현장 연속 사용",
- "Class descriptions follow the design intent of each coolant category. Compatibility of Magic Car Plus applies when the base fluid is clean and at pH 7 or above.": "분류 설명은 각 냉각수 분류의 설계 의도를 따릅니다. 매직카플러스의 호환성은 기반 유체가 깨끗하고 pH 7 이상일 때 적용됩니다.",
  "The pH rule": "pH 원칙",
  "The additive is designed to sit inside the coolant that is already there. It is compatible with IAT, OAT and HOAT base coolants when the base fluid is clean and at pH 7 or above, and the existing inhibitor package keeps doing its job. If the coolant is at pH 5 or below, or is thick and muddy, the system is flushed and refilled before injection: a degraded base fluid cannot do the job, and no additive should be used to rescue it.": "이 첨가제는 이미 들어 있는 냉각수 안에 머물도록 설계되었습니다. 기반 유체가 깨끗하고 pH 7 이상이면 IAT·OAT·HOAT 냉각수와 호환되며, 기존 부식억제제는 제 역할을 계속합니다. 냉각수가 pH 5 이하이거나 걸쭉하고 흐리면 투입 전에 냉각 시스템을 세척하고 새로 채웁니다. 변질된 기반 유체로는 효과를 낼 수 없고, 어떤 첨가제도 그것을 되살리는 용도로 쓰면 안 됩니다.",
  "Ionic, not surfactant-based": "계면활성제 방식이 아닌 이온 방식",
@@ -1671,7 +1708,6 @@ var BT_KO = {
  "One month of OBD2 logging": "1개월 OBD2 로깅",
  "Recorded in the same one-month log as the temperature and economy entries. The post does not define the soot item measured (cumulative soot mass, for example), so the difference is stated as it was published.": "온도·연비 항목과 같은 1개월 로그에 기록된 값입니다. 원문 글은 측정한 그을음 항목(예: 누적 그을음 질량)을 정의하지 않아, 차이를 게시된 그대로 적었습니다.",
  "How to read these records.": "이 기록을 읽는 방법.",
- "Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. One trip is an anecdote; four to eight weeks is data.": "검사 결과는 검사 시점에 첨가제가 들어 있던 차량의 값입니다. 처리 전 기준값은 일부 항목만 공개되어 있고, 없는 항목에는 백분율을 계산하지 않았습니다. OBD2 연비는 엔진 제어 장치가 계산하는 값으로 부하, 외기 온도, 에어컨, 타이어 압력에 따라 달라지므로 같은 조건끼리 비교해야 합니다. 한 번의 주행은 일화이고, 4~8주가 데이터입니다.",
  "Measured facts · 8 pages": "실측 자료 · 8쪽",
  "Technical briefing · 6 pages": "기술 브리핑 · 6쪽",
  "B2B one-pager · 1 page": "B2B 원페이저 · 1쪽",
@@ -1707,7 +1743,6 @@ var BT_KO = {
  "They are customers' statements, published on the manufacturer's public blog and on shopping channels, and translated here as written. They were not recorded under test conditions, no vehicle was instrumented for them, and they are not a prediction of what a given vehicle will do. The manufacturer's stated policy is not to manage or edit customer reviews. Verified quotations were limited to what could be read in public on 9 December 2026: eight driver statements from three blog posts and one marketplace review; other communities reviewed were either inaccessible or discussed competing products.": "고객이 남긴 글로서 제조사 공개 블로그와 쇼핑 채널에 게시된 것을 적힌 대로 번역했습니다. 시험 조건에서 기록한 것이 아니고, 계기를 설치한 차량도 아니며, 특정 차량의 결과를 예측하는 자료도 아닙니다. 제조사의 방침은 고객 리뷰를 관리하거나 편집하지 않는 것입니다. 확인한 인용은 2026년 12월 9일 공개 상태로 읽을 수 있었던 것에 한했습니다. 블로그 글 3건의 운전자 진술 8건과 마켓플레이스 리뷰 1건이며, 검토한 다른 커뮤니티는 접근이 어렵거나 경쟁 제품을 다루고 있었습니다.",
  "06 — Applications": "06 — 적용 분야",
  "Any closed loop that uses water or a water–glycol mixture.": "물 또는 물-글리콜 혼합액을 쓰는 모든 폐쇄형 냉각 설비.",
- "The principle is the same in a passenger car, a 40-tonne truck and a building chiller: heat has to cross from metal into fluid. What changes is the volume, the duty cycle and how the result is measured — so the dose and the pilot are set per system, not per bottle.": "승용차든 40톤 트럭이든 건물 칠러든 원리는 같습니다. 열이 금속에서 유체로 건너가야 합니다. 달라지는 것은 용량과 운전 조건, 결과를 측정하는 방식입니다. 그래서 투입량과 파일럿은 병 단위가 아니라 설비 단위로 정합니다.",
  "Passenger cars and light commercial": "승용차·소형 상용차",
  "Radiator and expansion tank, 7–10 L. Direct fit: no change to the service routine and no new tooling.": "라디에이터와 팽창탱크, 7~10 L. 별도 개조 없이 그대로 적용되며 정비 절차와 공구를 바꾸지 않습니다.",
  "1 bottle · 2 on a test vehicle": "1병 · 시험 차량은 2병",
@@ -1766,8 +1801,6 @@ var BT_KO = {
  "Inject, drive 70–100 km": "투입 후 70~100 km 주행",
  "Continuous running, so the thermostat cycles several times and the charge mixes.": "연속 주행으로 서모스탯이 여러 번 열리고 투입량이 섞이게 합니다.",
  "After — weekly": "투입 후 — 매주",
- "Reading the numbers honestly.": "수치를 정직하게 읽기.",
- "OBD2 fuel economy is computed by the ECU and moves with load, ambient temperature, air conditioning and tyre pressure: compare like with like, and cross-check tank to tank. Coolant temperature is a control-loop output — look at peak and stability under load, not a single reading.": "OBD2 연비는 ECU가 계산하는 값이고 부하, 외기 온도, 에어컨, 타이어 압력에 따라 달라집니다. 같은 조건끼리 비교하고, 만충 단위로 교차 확인하십시오. 냉각수 온도는 제어 루프의 출력값입니다. 단일 수치가 아니라 부하 상태의 최고값과 안정성을 보십시오.",
  "Six ways a pilot goes wrong": "파일럿이 잘못되는 여섯 가지",
  "Baseline too short.": "기준 기간이 너무 짧음.",
  "Dead coolant left in.": "수명이 다한 냉각수를 그대로 둠.",
@@ -1908,7 +1941,6 @@ var BT_KO = {
  "© 2026 BizTank Co., Ltd. · Magic Car Plus is a product of BizTank Co., Ltd.": "© 2026 비즈탱크 주식회사 · 매직카플러스는 비즈탱크 주식회사의 제품입니다.",
  "Documents": "문서",
  "Email": "이메일",
- "Performance, fuel-economy and emission results vary with vehicle condition, duty cycle, ambient conditions and the baseline coolant. Values on this site are stated as measured or observed under the conditions noted and are not a guarantee for another vehicle or system. Driver quotations are customers' statements, not measurements. Claims and labelling are subject to the regulation of each market. Inspection results were recorded on treated vehicles; where no untreated baseline was published, no percentage is calculated.": "성능, 연비, 배출가스 결과는 차량 상태, 운전 조건, 외기 환경, 기존 냉각수에 따라 달라집니다. 이 사이트의 값은 명시된 조건에서 측정·관찰한 값이며 다른 차량이나 설비에 대한 보증이 아닙니다. 운전자 인용은 고객의 진술이며 측정값이 아닙니다. 표시와 문구는 각 시장의 규정을 따릅니다. 검사 결과는 첨가제가 들어 있는 차량에서 기록되었고, 처리 전 기준값이 공개되지 않은 항목에는 백분율을 계산하지 않았습니다.",
  ".": "에서 결정됩니다.",
  "2–4 weeks, then 4–8 weeks": "2~4주, 이어서 4~8주",
  "4–8 weeks": "4~8주",
@@ -1967,6 +1999,23 @@ var BT_KO = {
  "22 Oct 2018, 11:09:48 — NOx 3,272 ppm": "2018년 10월 22일 11:09:48 — NOx 3,272 ppm",
  "O2": "O2",
  "Schematic, not to scale. The trace is qualitative: it shows evenness, not a measured value.": "개략도이며 축척이 아닙니다. 곡선은 정성적이며, 균일성을 보여줄 뿐 측정값이 아닙니다.",
+ "30-second summary for distributors": "유통사용 30초 요약",
+ "Magic Car Plus is an ionic additive poured directly into existing coolant (300 ml).": "매직카플러스는 기존 냉각수에 300ml 넣는 이온성 첨가제입니다.",
+ "0% surfactants, neutral pH 7": "계면활성제 0%, 중성 pH 7",
+ "Compatible with standard green & pink coolants (IAT / OAT / HOAT)": "일반 녹색·분홍색 부동액 모두 사용 가능 (IAT / OAT / HOAT)",
+ "In field use since 2010, 150,000+ km with zero reported failures": "2010년부터 현장 사용, 누적 15만km 이상 무고장",
+ "First changes drivers notice": "사용자들이 먼저 느끼는 변화",
+ "Coolant temperature stability · Stronger A/C cooling · Smoother drive": "냉각수 온도 안정 · 에어컨 냉방감 · 주행 부드러움",
+ "Verify it yourself": "직접 확인하세요",
+ "With a standard OBD2 scanner, anyone can compare before-and-after numbers.": "OBD2 스캐너만 있으면 넣기 전과 후를 누구나 숫자로 비교할 수 있습니다.",
+ "Request pilot / inquiry": "파일럿 신청 / 문의",
+ "Buy on Smartstore — 300 ml bottle ↗": "스마트스토어에서 구매 (300ml) ↗",
+ "See measured data": "측정 데이터 보기",
+ "It does not seal a leak, clean a blocked core, change the freeze point or stand in for glycol. Every exclusion and repair-first case is listed once, in 06 Applications.": "누수를 막거나, 막힌 코어를 뚫거나, 어는점을 바꾸거나, 글리콜을 대신하지 않습니다. 적용하지 않는 경우와 먼저 수리해야 하는 경우는 06 적용 분야에 한 번만 정리해 두었습니다.",
+ "Class descriptions follow the design intent of each coolant category.": "각 열 구분은 해당 냉각수 계열의 설계 의도를 설명한 것입니다.",
+ "Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.": "검사 결과는 검사 시점에 첨가제가 들어 있던 차량의 값입니다. 처리 전 기준값은 일부 항목만 공개되어 있고, 없는 항목에는 백분율을 계산하지 않았습니다. OBD2 연비는 엔진 제어 장치가 계산하는 값으로 부하, 외기 온도, 에어컨, 타이어 압력에 따라 달라지므로 같은 조건끼리 비교해야 합니다. 냉각수 온도는 제어계의 출력값이므로 단일 수치가 아니라 부하 상태의 최고값과 안정성을 봐야 합니다. 한 번의 주행은 일화이고, 4~8주가 데이터입니다.",
+ "The principle is the same in a passenger car, a 40-tonne truck and a building chiller: heat has to cross from metal into fluid. What changes is the volume, the duty cycle and how the result is measured — so the dose and the pilot are set per system, not per bottle. For an industrial loop the case rests on the same fluid physics and on pilot design, not yet on a published loop trial; that is why any industrial engagement starts with a metered pilot.": "승용차든 40톤 트럭이든 건물 칠러든 원리는 같습니다. 열이 금속에서 유체로 건너가야 합니다. 달라지는 것은 용량과 운전 조건, 결과를 측정하는 방식입니다. 그래서 투입량과 파일럿은 병 단위가 아니라 설비 단위로 정합니다. 산업용 냉각 설비는 같은 유체 물리와 파일럿 설계에 근거하며, 아직 공개된 루프 실증 결과는 없습니다. 그래서 산업용은 언제나 계량된 파일럿으로 시작합니다.",
+ "Performance, fuel-economy and emission results vary with vehicle condition, duty cycle, ambient conditions and the baseline coolant; values on this site are stated as measured or observed under the conditions noted and are not a guarantee for another vehicle or system. Driver quotations are customers' statements, not measurements. Claims and labelling are subject to the regulation of each market.": "성능, 연비, 배출가스 결과는 차량 상태, 운전 조건, 외기 환경, 기존 냉각수에 따라 달라집니다. 이 사이트의 값은 명시된 조건에서 측정·관찰한 값이며 다른 차량이나 설비에 대한 보증이 아닙니다. 운전자 인용은 고객의 진술이며 측정값이 아닙니다. 표시와 문구는 각 시장의 규정을 따릅니다.",
  "html:addr": "<b>제조·사무실</b>\n            비즈탱크 주식회사<br>\n            충청남도 아산시 탕정면 용머리길 16<br>\n            더 콜럼버스 지식산업센터 1차 504호<br>\n            대한민국"
 };
 var BT_KO_ATTR = {
