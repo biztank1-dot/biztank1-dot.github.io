@@ -376,6 +376,12 @@ td strong{color:var(--ink);font-weight:600}
 .doc-body p{font-size:12.6px;line-height:1.55;color:var(--body);margin-top:10px}
 .doc-body em{margin-top:auto;padding-top:12px;font-style:normal;font-size:12px;color:var(--accent);font-weight:600}
 
+/* Korean-edition document card and inline link (shown only on the Korean page) */
+.ko-doc{display:none}
+html[lang="ko"] .ko-doc{display:flex}
+.dl-row a.ko-doc-link{display:none}
+html[lang="ko"] .dl-row a.ko-doc-link{display:inline-flex}
+
 /* product block */
 .prod-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(14px,2vw,20px);align-items:stretch}
 .prod-grid .product-fig{grid-row:span 2}
@@ -918,6 +924,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       <div class="dl-row reveal">
         <a href="files/MagicCarPlus_Measured_Facts_EN.pdf">Measured facts · 7 pages</a>
         <a href="files/MagicCarPlus_Technical_Briefing_EN.pdf">Technical briefing · 6 pages</a>
+        <a class="ko-doc-link" href="files/MagicCarPlus_Technical_Briefing_KO.pdf">Technical briefing (Korean) · 6 pages</a>
         <a href="files/MagicCarPlus_B2B_OnePager.pdf">B2B one-pager · 1 page</a>
       </div>
 
@@ -1217,6 +1224,14 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       </div>
 
       <div class="docs">
+        <a class="doc ko-doc" href="files/MagicCarPlus_Technical_Briefing_KO.pdf">
+          <div class="doc-img"><img src="img/doc-briefing-ko.jpg" alt="First page of the Korean technical briefing" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>Technical briefing (Korean)</b><span>6 pages · Korean edition</span>
+            <p>The same six-page briefing written in Korean, for domestic workshops, distributors and buyers who want the engineering detail in their own language.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
         <a class="doc reveal" href="files/MagicCarPlus_B2B_OnePager.pdf">
           <div class="doc-img"><img src="img/doc-onepager.jpg" alt="First page of the Magic Car Plus B2B one-pager" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
@@ -1751,13 +1766,17 @@ var BT_KO = {
  "Evaluations and pilots are arranged directly from here.": "평가와 파일럿은 이곳에서 직접 진행합니다.",
  "11 — Documents": "11 — 문서",
  "The files behind this page.": "이 페이지의 근거 문서.",
- "Everything on this page is also available as a document a buyer can forward internally, print, or hand to a workshop. All are English, all carry the same conditions and the same limits as the page.": "이 페이지의 모든 내용은 내부 공유, 인쇄, 정비소 전달에 쓸 수 있는 문서로도 제공됩니다. 모두 영문이며, 이 페이지와 같은 조건과 같은 한계를 담고 있습니다.",
+ "Everything on this page is also available as a document a buyer can forward internally, print, or hand to a workshop. All are English, all carry the same conditions and the same limits as the page.": "이 페이지의 모든 내용은 내부 공유, 인쇄, 정비소 전달에 쓸 수 있는 문서로도 제공됩니다. 영문 문서 4종이 이 페이지와 같은 조건과 같은 한계를 담고 있고, 엔지니어용 6쪽 기술 브리핑은 한국어판도 함께 제공합니다.",
  "B2B one-pager": "B2B 원페이저",
  "1 page · for a first approach": "1쪽 · 첫 접촉용",
  "The product, the three core engineering points and what we are looking for, on one side.": "제품, 세 가지 핵심 공학 포인트, 저희가 찾는 파트너를 한 장에 담았습니다.",
  "Open PDF ↗": "PDF 열기 ↗",
  "Technical briefing": "기술 브리핑",
  "6 pages · for engineers": "6쪽 · 엔지니어용",
+ "Technical briefing (Korean)": "기술 브리핑 (한국어판)",
+ "6 pages · Korean edition": "6쪽 · 한국어판",
+ "The same six-page briefing written in Korean, for domestic workshops, distributors and buyers who want the engineering detail in their own language.": "같은 6쪽 기술 브리핑을 한국어로 옮긴 판입니다. 국내 정비소와 유통사, 기술 내용을 우리말로 확인하려는 구매자용입니다.",
+ "Technical briefing (Korean) · 6 pages": "기술 브리핑 (한국어판) · 6쪽",
  "Comparison with IAT/OAT/HOAT, the thermal mechanism, scope and limits, dosing and the OBD2 protocol.": "IAT/OAT/HOAT 비교, 열적 메커니즘, 적용 범위와 한계, 투입량, OBD2 프로토콜.",
  "Measured facts": "실측 자료",
  "7 pages · with source links": "7쪽 · 출처 링크 포함",
@@ -1857,6 +1876,7 @@ var BT_KO_ATTR = {
  "Magic Car Plus 300ml bottle and box, Made in Korea": "매직카플러스 300 ml 병과 박스, 한국 제조",
  "First page of the Magic Car Plus B2B one-pager": "매직카플러스 B2B 원페이저 첫 페이지",
  "First page of the technical briefing": "기술 브리핑 첫 페이지",
+ "First page of the Korean technical briefing": "한국어 기술 브리핑 첫 페이지",
  "First page of the measured facts document": "실측 자료 첫 페이지",
  "First page of the usage guide": "사용 가이드 첫 페이지",
  "Modern passenger car with the bonnet open in a clean service workshop": "깨끗한 정비 작업장에서 본넷을 연 승용차",
