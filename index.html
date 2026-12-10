@@ -427,12 +427,18 @@ html[lang="ko"] .ko-retail{display:flex;flex-wrap:wrap;align-items:center;justif
 .ko-retail span{display:block;margin-top:5px;font-size:13.2px;line-height:1.6;color:var(--body)}
 .ko-retail .retail-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;background:var(--navy);color:#fff;padding:13px 20px;border-radius:10px;font-size:14.4px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .15s ease}
 .ko-retail .retail-btn:hover{background:var(--accent-dark);color:#fff;text-decoration:none}
+.ko-retail .retail-actions{display:flex;flex-wrap:wrap;gap:10px;flex:0 0 auto;justify-content:flex-end}
+.ko-retail .retail-actions .retail-btn{border:1px solid transparent}
+.ko-retail .retail-btn.retail-btn-alt{background:none;color:var(--navy);border-color:var(--navy)}
+.ko-retail .retail-btn.retail-btn-alt:hover{background:#eaf2fe;color:var(--navy)}
 html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.07);margin-top:22px}
 .ko-retail-dark b{color:#fff}
 .ko-retail-dark span{color:#b2c2d2}
 .ko-retail-dark .retail-btn{background:#fff;color:var(--navy)}
 .ko-retail-dark .retail-btn:hover{background:#eaf2fe;color:var(--navy)}
-@media (max-width:620px){.ko-retail{padding:16px 18px}.ko-retail .retail-btn{width:100%;justify-content:center}}
+.ko-retail-dark .retail-btn.retail-btn-alt{background:none;color:#fff;border-color:rgba(255,255,255,.65)}
+.ko-retail-dark .retail-btn.retail-btn-alt:hover{background:rgba(255,255,255,.16);color:#fff}
+@media (max-width:620px){.ko-retail{padding:16px 18px}.ko-retail .retail-actions{width:100%;justify-content:stretch}.ko-retail .retail-btn{width:100%;justify-content:center}}
 @media print{.ko-retail{display:none!important}}
 .banner-band{padding:clamp(18px,2.6vw,30px) 0 0;background:var(--bg,#fff)}
 .banner{margin:0}
@@ -622,7 +628,8 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
           </div>
           <div class="sum-actions">
             <a class="btn btn-primary en-sum" href="#contact">Request pilot / inquiry</a>
-            <a class="btn btn-primary ko-sum" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Buy on Smartstore — 300 ml bottle ↗</a>
+            <a class="btn btn-primary ko-sum" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Buy on official store ↗</a>
+            <a class="btn btn-primary ko-sum" href="https://smartstore.naver.com/smallplus/products/8132061072" target="_blank" rel="noopener noreferrer">Buy from Korea distributor (Smallplus) ↗</a>
             <a class="btn btn-line" href="#data">See measured data</a>
           </div>
         </div>
@@ -689,9 +696,12 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       <div class="ko-retail">
         <div>
           <b>Retail purchase in Korea</b>
-          <span>Single 300 ml bottle, ordered and paid in Korean won on Naver Smartstore and delivered within Korea.</span>
+          <span>One 300 ml bottle, paid in Korean won and delivered within Korea — from the official store (biosStory) or the domestic distributor (Smallplus).</span>
         </div>
-        <a class="retail-btn" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Buy on Smartstore (300 ml) ↗</a>
+        <div class="retail-actions">
+          <a class="retail-btn" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Official store — biosStory (300 ml) ↗</a>
+          <a class="retail-btn retail-btn-alt" href="https://smartstore.naver.com/smallplus/products/8132061072" target="_blank" rel="noopener noreferrer">Korea distributor — Smallplus (300 ml) ↗</a>
+        </div>
       </div>
 
       <div class="reveal" style="margin-top:clamp(16px,2vw,22px)">
@@ -1477,9 +1487,12 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
           <div class="ko-retail ko-retail-dark">
             <div>
               <b>Single bottle in Korea</b>
-              <span>One 300 ml bottle for a passenger car, bought directly on Naver Smartstore.</span>
+              <span>One 300 ml bottle for a passenger car — official store (biosStory) or domestic distributor (Smallplus), delivered within Korea.</span>
             </div>
-            <a class="retail-btn" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Buy on Smartstore (300 ml) ↗</a>
+            <div class="retail-actions">
+              <a class="retail-btn" href="https://naver.me/FbBwV8kL" target="_blank" rel="noopener noreferrer">Official store — biosStory (300 ml) ↗</a>
+              <a class="retail-btn retail-btn-alt" href="https://smartstore.naver.com/smallplus/products/8132061072" target="_blank" rel="noopener noreferrer">Korea distributor — Smallplus (300 ml) ↗</a>
+            </div>
           </div>
           <address class="addr" data-i18n-html="html:addr">
             <b>Manufacturing and office</b>
@@ -1577,9 +1590,10 @@ var BT_KO = {
  "Service interval": "교환 주기",
  "Once per coolant fill": "냉각수 교환 시 1회",
  "What it does not do.": "하지 않는 일.",
- "Retail purchase in Korea": "국내 개인 구매",
- "Single 300 ml bottle, ordered and paid in Korean won on Naver Smartstore and delivered within Korea.": "300 ml 1병을 네이버 스마트스토어에서 원화로 결제하고 국내 배송으로 받으실 수 있습니다.",
- "Buy on Smartstore (300 ml) ↗": "국내 개인 구매 (스마트스토어 · 300ml) ↗",
+ "Retail purchase in Korea": "국내 구매",
+ "One 300 ml bottle, paid in Korean won and delivered within Korea — from the official store (biosStory) or the domestic distributor (Smallplus).": "300 ml 1병을 원화로 결제하고 국내에서 받으실 수 있습니다. 공식 스토어(바이오스토리) 또는 국내 총판(스몰플러스) 스마트스토어에서 구매하세요.",
+ "Official store — biosStory (300 ml) ↗": "공식 스토어 (바이오스토리 · 300ml) ↗",
+ "Korea distributor — Smallplus (300 ml) ↗": "국내 총판 (스몰플러스 · 300ml) ↗",
  "02 — Technology": "02 — 기술 원리",
  "Three engineering decisions, one thermal job.": "세 가지 공학적 판단, 하나의 열적 과제.",
  "Heat leaves the combustion chamber through the metal, and then has to enter the coolant. That last step happens across a film of fluid a fraction of a millimetre thick, held almost still against the wall by viscosity. It is the largest single resistance in the cooling path, and it is the one ordinary coolant chemistry does not touch.": "열은 연소실에서 금속을 지나 나온 뒤, 다시 냉각수로 들어가야 합니다. 그 마지막 단계는 점성 때문에 벽면에 거의 정지해 있는, 1 mm의 몇 분의 일 두께 유체막을 가로질러 일어납니다. 냉각 경로에서 가장 큰 단일 저항이며, 기존 냉각수가 손대지 않는 부분입니다.",
@@ -1930,8 +1944,8 @@ var BT_KO = {
  "Evaluation units first — ten vehicles or one loop — with the protocol and the record sheet, at sample cost plus freight. If the data holds on your vehicles, terms follow: distribution, territory and exclusivity are agreed in writing after that review, not before it.": "먼저 평가용 샘플입니다. 차량 10대 또는 냉각 설비 1기에 프로토콜과 기록지를 함께 보내며, 비용은 샘플 원가에 운송비를 더한 수준입니다. 귀사 차량에서 데이터가 유지되면 그때 조건을 정합니다. 유통, 지역, 독점은 그 검토 이후에 서면으로 합의하며, 그 전에 정하지 않습니다.",
  "13 — Contact": "13 — 연락처",
  "Start with a sample and a protocol.": "샘플과 프로토콜에서 시작합니다.",
- "Single bottle in Korea": "국내 개인 구매",
- "One 300 ml bottle for a passenger car, bought directly on Naver Smartstore.": "승용차 1대분 300 ml 1병을 네이버 스마트스토어에서 바로 구매하실 수 있습니다.",
+ "Single bottle in Korea": "국내 구매",
+ "One 300 ml bottle for a passenger car — official store (biosStory) or domestic distributor (Smallplus), delivered within Korea.": "승용차 1대분 300 ml 1병. 공식 스토어(바이오스토리) 또는 국내 총판(스몰플러스)에서 국내 배송으로 받으실 수 있습니다.",
  "Tell us the vehicles or the loop, the coolant volume and what you want to see move — temperature stability, economy, smoke, or service interval. We will answer with the dosing, the protocol and the data you would need to check it yourself.": "차량 또는 설비, 냉각수 용량, 그리고 무엇이 달라지길 원하는지 알려 주십시오. 온도 안정성, 연비, 매연, 정비 주기 중 무엇이든 좋습니다. 투입량과 프로토콜, 직접 확인하실 데이터로 답하겠습니다.",
  "Manufacturing and office": "제조·사무실",
  "BizTank Co., Ltd.": "비즈탱크 주식회사",
@@ -2012,7 +2026,8 @@ var BT_KO = {
  "Verify it yourself": "직접 확인하세요",
  "With a standard OBD2 scanner, anyone can compare before-and-after numbers.": "OBD2 스캐너만 있으면 넣기 전과 후를 누구나 숫자로 비교할 수 있습니다.",
  "Request pilot / inquiry": "파일럿 신청 / 문의",
- "Buy on Smartstore — 300 ml bottle ↗": "스마트스토어에서 구매 (300ml) ↗",
+ "Buy on official store ↗": "공식 스토어 구매 ↗",
+ "Buy from Korea distributor (Smallplus) ↗": "국내 총판 구매 (스몰플러스) ↗",
  "See measured data": "측정 데이터 보기",
  "It does not seal a leak, clean a blocked core, change the freeze point or stand in for glycol. Every exclusion and repair-first case is listed once, in 06 Applications.": "누수를 막거나, 막힌 코어를 뚫거나, 어는점을 바꾸거나, 글리콜을 대신하지 않습니다. 적용하지 않는 경우와 먼저 수리해야 하는 경우는 06 적용 분야에 한 번만 정리해 두었습니다.",
  "Class descriptions follow the design intent of each coolant category.": "각 열 구분은 해당 냉각수 계열의 설계 의도를 설명한 것입니다.",
