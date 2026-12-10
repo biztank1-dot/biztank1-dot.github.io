@@ -410,6 +410,14 @@ td strong{color:var(--ink);font-weight:600}
 .doc-body span{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px}
 .doc-body p{font-size:12.6px;line-height:1.55;color:var(--body);margin-top:10px}
 .doc-body em{margin-top:auto;padding-top:12px;font-style:normal;font-size:12px;color:var(--accent);font-weight:600}
+/* third-party laboratory report: full-width row above the document grid, shown on both language pages */
+.docs .doc-wide{grid-column:1/-1}
+@media (min-width:641px){
+.docs .doc-wide{flex-direction:row;align-items:stretch}
+.docs .doc-wide .doc-img{flex:0 0 210px;display:flex;align-items:center;justify-content:center;padding:18px;border-bottom:0;border-right:1px solid var(--line)}
+.docs .doc-wide .doc-img img{max-width:158px;border:1px solid var(--line);border-radius:4px}
+.docs .doc-wide .doc-body{padding:20px 24px 20px}
+}
 
 /* Korean-edition document card and inline link (shown only on the Korean page) */
 .ko-doc{display:none}
@@ -1420,6 +1428,14 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       </div>
 
       <div class="docs">
+        <a class="doc doc-wide reveal" href="files/MagicCarPlus_Michelson_EPA_2010.pdf">
+          <div class="doc-img"><img src="img/doc-epa-2010.jpg" alt="First page of the Michelson Laboratories report of 19 March 2010" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>Michelson Lab Safety Report (EPA Methods, 2010)</b><span>6 pages · Report 022410-C67987A</span>
+            <p>Safety test report from an ISO/IEC 17025 accredited laboratory (Michelson Laboratories, Inc., Commerce, CA): metals by EPA 200.7, mercury by EPA 245.1 MOD, lead and zinc by AOAC 984.27, and semi-volatile organics by EPA 8270C (GC/MS), on a MAGIC CAR PLUS liquid sample. Seventeen metals, of which only barium (46.2 mg/L) and zinc (13.9 mg/L) were above the detection limit; some sixty semi-volatile compounds, of which only benzoic acid (2,000 µg/L) was detected. Submitted by Three Castle Inc. (Irvine, CA), the US distribution company at the time. Page 5 is the 8270C QC recovery sheet exactly as it appears in the scan, under the sample ID "Magic Car Wash". A laboratory test report, not an EPA registration or approval.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
         <a class="doc ko-doc" href="files/MagicCarPlus_B2B_OnePager_KO.pdf">
           <div class="doc-img"><img src="img/doc-onepager-ko.jpg" alt="First page of the Korean B2B one-pager" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
@@ -1556,6 +1572,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <h3>United States</h3>
             <p class="region-sub">Commercial fleets, the 2027 NOx rule, and a 12.8-year-old fleet</p>
             <p>Heavy- and medium-duty fleets, logistics, public and utility fleets. From model year 2027 the federal heavy-duty NOx limit falls to 0.035 g/bhp-hr, 82.5% below today's standard, while the light vehicle in service averages 12.8 years — the rule reaches new engines, not the fleet on the road.</p>
+            <p>In March 2010 a US laboratory accredited to ISO/IEC 17025 (Michelson Laboratories, Commerce CA) issued a metals and SVOC test report on a MAGIC CAR PLUS sample to EPA Methods 200.7, 245.1 and 8270C — Report 022410-C67987A.</p>
             <div class="region-foot">
               <span>2 pages · figures with year and institution</span>
               <a class="en-doc-link" href="files/MagicCarPlus_Brief_USA_EN.pdf">Open the United States brief ↗</a>
@@ -2280,6 +2297,10 @@ var BT_KO = {
  "Fuel economy was 16.3–20.0 km/L on the four October trips and 20.2–22.1 km/L on the three December trips — same car, same app, same driver. Cold weather normally raises fuel use, through longer warm-up and winter fuel, so the December readings were taken in the less favourable season. The closest pair is 65.8 km in 57 minutes at 18.0 km/L on 19 October and 66.6 km in 1 h 01 min at 22.1 km/L on 16 December: similar distance, similar duration, average speeds 4 km/h apart. Two trips are still two trips.": "10월 네 번의 주행에서 연비는 16.3~20.0 km/L, 12월 세 번의 주행에서는 20.2~22.1 km/L였습니다. 같은 차, 같은 앱, 같은 운전자입니다. 추운 날씨는 예열 시간이 길어지고 겨울용 연료를 쓰기 때문에 연료 사용을 보통 늘리므로, 12월 값은 불리한 계절에 기록된 것입니다. 가장 비슷한 두 주행은 10월 19일 65.8 km·57분·18.0 km/L와 12월 16일 66.6 km·1시간 01분·22.1 km/L로, 거리와 시간이 비슷하고 평균 속도는 4 km/h 차이입니다. 그래도 두 번의 주행은 두 번의 주행일 뿐입니다.",
  "Soot is a DPF state, not a rate.": "매연포집량은 DPF의 상태값이지 비율이 아닙니다.",
  "The app reports soot mass held in the DPF at the moment of the reading, and the distance run since the last regeneration — 10 km behind the 7.4 g on 19 October, 112 km behind the 4.3 g on 3 December. Because that distance differs from trip to trip, these screens do not establish soot per kilometre; the 2.7 g at 12 km after regeneration on 21 October shows how far the value moves on its own. All figures come from the owner's app screens: there is no dynamometer, inspection bench or fuel-flow meter behind them.": "앱은 측정 시점에 DPF에 쌓여 있는 매연 질량과 마지막 재생 이후 주행거리를 함께 표시합니다. 10월 19일 7.4 g은 재생 후 10 km, 12월 3일 4.3 g은 재생 후 112 km 지점의 값입니다. 이 거리가 주행마다 다르므로 이 화면들만으로 km당 매연량을 구할 수는 없습니다. 10월 21일 오전의 재생 후 12 km에서 2.7 g이라는 값은 이 수치가 스스로 얼마나 움직이는지를 보여줍니다. 모든 값은 차주의 앱 화면에서 나온 것이며, 그 뒤에 다이나모나 검사 벤치, 연료 유량계는 없습니다.",
+ "Michelson Lab Safety Report (EPA Methods, 2010)": "미국 공인기관 안전성 성적서 (EPA 시험법, 2010)",
+ "6 pages · Report 022410-C67987A": "6쪽 · Report 022410-C67987A",
+ "Safety test report from an ISO/IEC 17025 accredited laboratory (Michelson Laboratories, Inc., Commerce, CA): metals by EPA 200.7, mercury by EPA 245.1 MOD, lead and zinc by AOAC 984.27, and semi-volatile organics by EPA 8270C (GC/MS), on a MAGIC CAR PLUS liquid sample. Seventeen metals, of which only barium (46.2 mg/L) and zinc (13.9 mg/L) were above the detection limit; some sixty semi-volatile compounds, of which only benzoic acid (2,000 µg/L) was detected. Submitted by Three Castle Inc. (Irvine, CA), the US distribution company at the time. Page 5 is the 8270C QC recovery sheet exactly as it appears in the scan, under the sample ID \"Magic Car Wash\". A laboratory test report, not an EPA registration or approval.": "ISO/IEC 17025 공인시험기관(Michelson Laboratories, Inc., 미국 캘리포니아 커머스)이 MAGIC CAR PLUS 액상 시료로 EPA 200.7(금속), EPA 245.1 MOD(수은), AOAC 984.27(납·아연), EPA 8270C(GC/MS, 반휘발성 유기화합물) 시험을 수행한 안전성 시험 성적서입니다. 금속 17종 가운데 검출한계를 넘은 항목은 바륨(46.2 mg/L)과 아연(13.9 mg/L) 두 가지이고, 반휘발성 유기화합물 60여 종 가운데 검출된 항목은 벤조산(2,000 µg/L) 한 가지입니다. 의뢰사는 당시 미국 유통법인 Three Castle Inc.(캘리포니아 어바인)입니다. 5쪽은 스캔본에 실린 그대로의 8270C QC 회수율 페이지이며 시료 ID는 \"Magic Car Wash\"입니다. 시험기관 성적서이며 EPA 등록이나 승인을 뜻하지 않습니다.",
+ "In March 2010 a US laboratory accredited to ISO/IEC 17025 (Michelson Laboratories, Commerce CA) issued a metals and SVOC test report on a MAGIC CAR PLUS sample to EPA Methods 200.7, 245.1 and 8270C — Report 022410-C67987A.": "2010년 3월에는 미국의 ISO/IEC 17025 공인시험기관(Michelson Laboratories, 캘리포니아 커머스)이 MAGIC CAR PLUS 시료로 EPA 200.7 · 245.1 · 8270C 시험법에 따른 중금속·SVOC 시험을 마치고 성적서(Report 022410-C67987A)를 발행했습니다.",
  "html:addr": "<b>제조·사무실</b>\n            비즈탱크 주식회사<br>\n            충청남도 아산시 탕정면 용머리길 16<br>\n            더 콜럼버스 지식산업센터 1차 504호<br>\n            대한민국"
 };
 var BT_KO_ATTR = {
@@ -2319,7 +2340,8 @@ var BT_KO_ATTR = {
  "MonsterGauge trip screen, 19 October: 65.8 km in 57 minutes, 18.0 km/L since engine start, coolant 85 °C": "몬스터게이지 주행 화면, 10월 19일: 65.8 km, 57분, 시동 후 연비 18.0 km/L, 냉각수 85 °C",
  "MonsterGauge sensor screen, 19 October: intake 24.8 °C, catalyst 175 °C, DPF 203 °C, soot 7.4 g, coolant 86 °C": "몬스터게이지 센서 화면, 10월 19일: 흡기 24.8 °C, 촉매 175 °C, DPF 203 °C, 매연포집량 7.4 g, 냉각수 86 °C",
  "MonsterGauge trip screen, 16 December: 66.6 km in 1 hour 1 minute, 22.1 km/L since engine start, coolant 82 °C": "몬스터게이지 주행 화면, 12월 16일: 66.6 km, 1시간 1분, 시동 후 연비 22.1 km/L, 냉각수 82 °C",
- "MonsterGauge sensor screen, 16 December: intake 6.0 °C, catalyst 128 °C, DPF 142 °C, soot 3.9 g, coolant 83 °C": "몬스터게이지 센서 화면, 12월 16일: 흡기 6.0 °C, 촉매 128 °C, DPF 142 °C, 매연포집량 3.9 g, 냉각수 83 °C"
+ "MonsterGauge sensor screen, 16 December: intake 6.0 °C, catalyst 128 °C, DPF 142 °C, soot 3.9 g, coolant 83 °C": "몬스터게이지 센서 화면, 12월 16일: 흡기 6.0 °C, 촉매 128 °C, DPF 142 °C, 매연포집량 3.9 g, 냉각수 83 °C",
+ "First page of the Michelson Laboratories report of 19 March 2010": "2010년 3월 19일자 Michelson Laboratories 성적서 첫 페이지"
 };
 var BT_META = {
  "title": "비즈탱크 · 매직카플러스 — 폐쇄형 열 시스템용 냉각수 첨가제",
