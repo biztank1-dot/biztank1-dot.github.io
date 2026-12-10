@@ -145,6 +145,7 @@ html[lang="ko"] body{line-height:1.72;word-break:keep-all;overflow-wrap:break-wo
 html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] h4{letter-spacing:-.012em;line-height:1.3}
 html[lang="ko"] .hero h1{line-height:1.16}
 html[lang="ko"] .eyebrow,html[lang="ko"] .sec-num,html[lang="ko"] .card-num,html[lang="ko"] .chart-top b,html[lang="ko"] .sum-label{letter-spacing:.08em}
+html[lang="ko"] .region .region-sub{letter-spacing:.02em}
 html[lang="ko"] .sum-lead{line-height:1.5}
 html[lang="ko"] thead th{letter-spacing:.04em}
 html[lang="ko"] .hero-sub,html[lang="ko"] .lede{line-height:1.78}
@@ -414,6 +415,26 @@ html[lang="ko"] .en-doc{display:none}
 .dl-row a.ko-doc-link{display:none}
 html[lang="ko"] .dl-row a.ko-doc-link{display:inline-flex}
 html[lang="ko"] .dl-row a.en-doc-link{display:none}
+.doc-more{margin-top:20px;font-size:13.4px;font-weight:600}
+
+/* regional briefs */
+.regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.region{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:border-color .18s,box-shadow .18s}
+.region:hover{border-color:var(--line-2);box-shadow:0 16px 34px -26px rgba(10,26,42,.55)}
+.region-img{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:7px}
+.region-img img{display:block;width:100%;height:auto;border-radius:3px}
+.region-no{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--accent);display:block}
+.region h3{font-size:1.04rem;margin-top:4px}
+.region .region-sub{margin-top:6px;font-size:12.4px;line-height:1.5;color:var(--muted);font-family:var(--mono)}
+.region-body > p:not(.region-sub){margin-top:10px;font-size:13.2px;line-height:1.6;color:var(--body)}
+.region-foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line-2);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
+.region-foot span{font-family:var(--mono);font-size:10.8px;color:var(--muted)}
+.region-foot a{font-size:12.6px;font-weight:600;white-space:nowrap}
+.ko-doc-link{display:none}
+html[lang="ko"] .ko-doc-link{display:inline-flex}
+html[lang="ko"] .en-doc-link{display:none}
+@media (max-width:860px){.regions{grid-template-columns:1fr}}
+@media (max-width:480px){.region{grid-template-columns:1fr}.region-img{max-width:152px}}
 
 /* product block */
 .prod-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(14px,2vw,20px);align-items:stretch}
@@ -1399,17 +1420,96 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         </a>
       </div>
 
+      <p class="doc-more reveal"><a href="#regions">Regional briefs for India, Southeast Asia, the Middle East and the United States ↗</a></p>
+
       <div class="note-box reveal">
         <b>Sources.</b> The measurement records and driver statements quoted on this page were published on the manufacturer's public blog <a href="https://blog.naver.com/katu13" target="_blank" rel="noopener">blog.naver.com/katu13</a> and on the founder's <a href="https://www.linkedin.com/in/hyungjun-kim-4026633a2" target="_blank" rel="noopener">LinkedIn profile</a>; each record links to the post it came from. Marketplace rating checked on <a href="https://price.enuri.com/catalog/108776271" target="_blank" rel="noopener">the price-comparison listing</a>, 9 December 2026.
       </div>
     </div>
   </section>
 
-  <!-- ============ FAQ ============ -->
-  <section id="faq" class="sec-soft">
+  <!-- ============ REGIONAL BRIEFS ============ -->
+  <section id="regions" class="sec-soft">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">12 — FAQ</span>
+        <span class="sec-num">12 — Regional briefs</span>
+        <h2>Four markets, four briefs.</h2>
+        <p class="lede">Each brief is two pages on one market: the published figures with the year and the institution that issued them, the thermal step the local standards do not cover, and the values measured on Korean vehicles. Every figure carries its source on page 2, on the same evidence standard as the rest of this page.</p>
+      </div>
+
+      <div class="regions">
+        <article class="region reveal">
+          <div class="region-img"><img src="img/brief-india.jpg" data-src-ko="img/brief-india-ko.jpg" alt="First page of the India regional brief" width="360" height="509" loading="lazy" decoding="async"></div>
+          <div class="region-body">
+            <span class="region-no">01</span>
+            <h3>India</h3>
+            <p class="region-sub">Urban air quality, BS VI, and the fleet that predates it</p>
+            <p>Delhi-NCR, Mumbai, Kolkata, Chennai, commercial diesel. 354 million vehicles are registered, transport is 28% of Delhi's winter PM2.5 and 81% of its NOx, and the 2020 leap to BS VI on 10 ppm sulfur fuel set the vehicle — not the heat-transfer condition of the coolant already in service.</p>
+            <div class="region-foot">
+              <span>2 pages · figures with year and institution</span>
+              <a class="en-doc-link" href="files/MagicCarPlus_Brief_India_EN.pdf">Open the India brief ↗</a>
+              <a class="ko-doc-link" href="files/MagicCarPlus_Brief_India_KO.pdf">India brief (Korean) ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="region reveal">
+          <div class="region-img"><img src="img/brief-sea.jpg" data-src-ko="img/brief-sea-ko.jpg" alt="First page of the Southeast Asia regional brief" width="360" height="509" loading="lazy" decoding="async"></div>
+          <div class="region-body">
+            <span class="region-no">02</span>
+            <h3>Southeast Asia</h3>
+            <p class="region-sub">National targets, the in-use fleet, and cooling under tropical load</p>
+            <p>Philippines, Indonesia, Malaysia, Vietnam. The Philippine target is 75% by 2030, against a fleet that grew 6% a year and is projected at 97.2 million vehicles by 2050; diesel PUVs are up to 94% of roadside soot mass in Metro Manila, on Euro 4 fuel since 2016.</p>
+            <div class="region-foot">
+              <span>2 pages · figures with year and institution</span>
+              <a class="en-doc-link" href="files/MagicCarPlus_Brief_SEA_EN.pdf">Open the Southeast Asia brief ↗</a>
+              <a class="ko-doc-link" href="files/MagicCarPlus_Brief_SEA_KO.pdf">Southeast Asia brief (Korean) ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="region reveal">
+          <div class="region-img"><img src="img/brief-middle-east.jpg" data-src-ko="img/brief-middle-east-ko.jpg" alt="First page of the Middle East regional brief" width="360" height="509" loading="lazy" decoding="async"></div>
+          <div class="region-body">
+            <span class="region-no">03</span>
+            <h3>Middle East</h3>
+            <p class="region-sub">Ambient heat, cooling load, and road transport in the Gulf</p>
+            <p>Saudi Arabia, UAE, Qatar, Kuwait; construction, logistics and government fleets. 53.9 °C is the highest temperature verified in Asia, cooling is about half of MENA peak power, road transport is 22% of Saudi CO2, and at 50 °C the margin left in the radiator is the constraint.</p>
+            <div class="region-foot">
+              <span>2 pages · figures with year and institution</span>
+              <a class="en-doc-link" href="files/MagicCarPlus_Brief_MiddleEast_EN.pdf">Open the Middle East brief ↗</a>
+              <a class="ko-doc-link" href="files/MagicCarPlus_Brief_MiddleEast_KO.pdf">Middle East brief (Korean) ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="region reveal">
+          <div class="region-img"><img src="img/brief-usa.jpg" data-src-ko="img/brief-usa-ko.jpg" alt="First page of the United States regional brief" width="360" height="509" loading="lazy" decoding="async"></div>
+          <div class="region-body">
+            <span class="region-no">04</span>
+            <h3>United States</h3>
+            <p class="region-sub">Commercial fleets, the 2027 NOx rule, and a 12.8-year-old fleet</p>
+            <p>Heavy- and medium-duty fleets, logistics, public and utility fleets. From model year 2027 the federal heavy-duty NOx limit falls to 0.035 g/bhp-hr, 82.5% below today's standard, while the light vehicle in service averages 12.8 years — the rule reaches new engines, not the fleet on the road.</p>
+            <div class="region-foot">
+              <span>2 pages · figures with year and institution</span>
+              <a class="en-doc-link" href="files/MagicCarPlus_Brief_USA_EN.pdf">Open the United States brief ↗</a>
+              <a class="ko-doc-link" href="files/MagicCarPlus_Brief_USA_KO.pdf">United States brief (Korean) ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="note-box reveal">
+        <b>Before any market claim.</b> The additive is compatible with the IAT, OAT or HOAT coolant already in a system when that fluid is clean and at pH 7 or above, and it adds no corrosion-inhibitor chemistry of its own (03 Comparison). None of these briefs states compliance with a local standard; compliance is decided by the authority in each market.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">13 — FAQ</span>
         <h2>Questions buyers actually ask.</h2>
         <p class="lede">Short answers, with the limits stated where they apply. If a question is missing, write it in the first email — it will be answered the same way.</p>
       </div>
@@ -1480,7 +1580,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
     <div class="wrap">
       <div class="contact-grid">
         <div class="reveal">
-          <span class="sec-num">13 — Contact</span>
+          <span class="sec-num">14 — Contact</span>
           <h2>Start with a sample and a protocol.</h2>
           <p class="lede">Tell us the vehicles or the loop, the coolant volume and what you want to see move — temperature stability, economy, smoke, or service interval. We will answer with the dosing, the protocol and the data you would need to check it yourself.</p>
           <a class="mail-btn" href="mailto:biztank1@gmail.com?subject=Magic%20Car%20Plus%20—%20pilot%20inquiry">biztank1@gmail.com</a>
@@ -1527,7 +1627,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <div style="margin-top:6px">© 2026 BizTank Co., Ltd. · Magic Car Plus is a product of BizTank Co., Ltd.</div>
       </div>
       <div>
-        <a href="#product">Product</a> · <a href="#technology">Technology</a> · <a href="#data">Measured data</a> · <a href="#voices">Field voices</a> · <a href="#faq">FAQ</a> · <a href="#documents">Documents</a> · <a href="mailto:biztank1@gmail.com">Email</a>
+        <a href="#product">Product</a> · <a href="#technology">Technology</a> · <a href="#data">Measured data</a> · <a href="#voices">Field voices</a> · <a href="#faq">FAQ</a> · <a href="#documents">Documents</a> · <a href="#regions">Regional briefs</a> · <a href="mailto:biztank1@gmail.com">Email</a>
       </div>
     </div>
     <p class="foot-note">Performance, fuel-economy and emission results vary with vehicle condition, duty cycle, ambient conditions and the baseline coolant; values on this site are stated as measured or observed under the conditions noted and are not a guarantee for another vehicle or system. Driver quotations are customers' statements, not measurements. Claims and labelling are subject to the regulation of each market.</p>
@@ -1916,7 +2016,35 @@ var BT_KO = {
  "; each record links to the post it came from. Marketplace rating checked on": ". 각 기록에는 원문 글로 가는 링크가 있습니다. 마켓플레이스 평점은",
  "the price-comparison listing": "가격비교 페이지",
  ", 9 December 2026.": "에서 2026년 12월 9일 확인했습니다.",
- "12 — FAQ": "12 — FAQ",
+ "Regional briefs for India, Southeast Asia, the Middle East and the United States ↗": "인도·동남아시아·중동·미국의 권역별 브리프 보기 ↗",
+ "12 — Regional briefs": "12 — 권역별 안내",
+ "Four markets, four briefs.": "네 시장, 네 권의 브리프.",
+ "Each brief is two pages on one market: the published figures with the year and the institution that issued them, the thermal step the local standards do not cover, and the values measured on Korean vehicles. Every figure carries its source on page 2, on the same evidence standard as the rest of this page.": "권역별 브리프는 시장 하나를 2쪽에 담습니다. 연도와 발표 기관을 밝힌 발표 수치, 현지 기준이 다루지 않는 열적 단계, 한국 차량에서 측정한 값이 차례로 들어갑니다. 모든 수치에 2쪽 출처가 붙어 있으며, 이 페이지의 나머지와 같은 증거 기준을 따릅니다.",
+ "India": "인도",
+ "Urban air quality, BS VI, and the fleet that predates it": "도시 대기질, BS VI, 그리고 그 이전에 만들어진 차량",
+ "Delhi-NCR, Mumbai, Kolkata, Chennai, commercial diesel. 354 million vehicles are registered, transport is 28% of Delhi's winter PM2.5 and 81% of its NOx, and the 2020 leap to BS VI on 10 ppm sulfur fuel set the vehicle — not the heat-transfer condition of the coolant already in service.": "델리-NCR·뭄바이·콜카타·첸나이, 상용 디젤. 등록 차량은 3억 5,400만 대이고 수송이 델리 겨울 PM2.5의 28%, NOx의 81%를 차지합니다. 2020년 황 10 ppm 연료와 함께 BS VI로 한 번에 넘어간 기준은 신차를 정할 뿐, 이미 운행 중인 차량의 냉각수 열전달 조건을 정하지는 않습니다.",
+ "Southeast Asia": "동남아시아",
+ "National targets, the in-use fleet, and cooling under tropical load": "국가 목표, 운행 중인 차량, 열대 부하에서의 냉각",
+ "Philippines, Indonesia, Malaysia, Vietnam. The Philippine target is 75% by 2030, against a fleet that grew 6% a year and is projected at 97.2 million vehicles by 2050; diesel PUVs are up to 94% of roadside soot mass in Metro Manila, on Euro 4 fuel since 2016.": "필리핀·인도네시아·말레이시아·베트남. 필리핀은 2030년까지 75% 감축을 목표로 하고, 차량은 연 6%씩 늘어 2050년 9,720만 대로 전망됩니다. 마닐라 도로변 매연 질량의 최대 94%는 디젤 PUV에서 나오며, 연료는 2016년부터 유로 4입니다.",
+ "Middle East": "중동",
+ "Ambient heat, cooling load, and road transport in the Gulf": "걸프의 외기 열, 냉방 부하, 도로 수송",
+ "Saudi Arabia, UAE, Qatar, Kuwait; construction, logistics and government fleets. 53.9 °C is the highest temperature verified in Asia, cooling is about half of MENA peak power, road transport is 22% of Saudi CO2, and at 50 °C the margin left in the radiator is the constraint.": "사우디·UAE·카타르·쿠웨이트, 건설·물류·관공서 차량군. 아시아에서 확인된 최고 기온은 53.9 °C이고, 냉방이 MENA 최대 전력의 약 절반을 쓰며, 도로 수송은 사우디 CO2의 22%입니다. 외기가 50 °C일 때 남은 라디에이터 여유가 실제 제약입니다.",
+ "United States": "미국",
+ "Commercial fleets, the 2027 NOx rule, and a 12.8-year-old fleet": "상용 차량군, 2027년 NOx 기준, 평균 12.8년 된 차량",
+ "Heavy- and medium-duty fleets, logistics, public and utility fleets. From model year 2027 the federal heavy-duty NOx limit falls to 0.035 g/bhp-hr, 82.5% below today's standard, while the light vehicle in service averages 12.8 years — the rule reaches new engines, not the fleet on the road.": "중·대형 상용차, 물류, 공공·유틸리티 차량군. 2027년식부터 연방 대형차 NOx 한도가 0.035 g/bhp-hr로 낮아져 현행 기준보다 82.5% 강화되지만, 운행 중인 승용차의 평균 차령은 12.8년입니다. 기준은 새 엔진에 적용되고, 이미 도로를 달리는 차량에는 적용되지 않습니다.",
+ "2 pages · figures with year and institution": "2쪽 · 연도와 기관을 밝힌 수치",
+ "Open the India brief ↗": "인도 브리프 열기 ↗",
+ "India brief (Korean) ↗": "인도 브리프 (한국어판) ↗",
+ "Open the Southeast Asia brief ↗": "동남아시아 브리프 열기 ↗",
+ "Southeast Asia brief (Korean) ↗": "동남아시아 브리프 (한국어판) ↗",
+ "Open the Middle East brief ↗": "중동 브리프 열기 ↗",
+ "Middle East brief (Korean) ↗": "중동 브리프 (한국어판) ↗",
+ "Open the United States brief ↗": "미국 브리프 열기 ↗",
+ "United States brief (Korean) ↗": "미국 브리프 (한국어판) ↗",
+ "Before any market claim.": "시장별 주장에 앞서.",
+ "The additive is compatible with the IAT, OAT or HOAT coolant already in a system when that fluid is clean and at pH 7 or above, and it adds no corrosion-inhibitor chemistry of its own (03 Comparison). None of these briefs states compliance with a local standard; compliance is decided by the authority in each market.": "이 첨가제는 기존 냉각수가 깨끗하고 pH 7 이상일 때 IAT·OAT·HOAT 냉각수와 모두 호환되며, 자체적인 부식억제 화학을 더하지 않습니다(03 비교). 이 브리프들은 어느 나라 기준에 대한 적합성도 주장하지 않습니다. 적합성은 각 시장의 당국이 판정합니다.",
+ "Regional briefs": "권역별 브리프",
+ "13 — FAQ": "13 — FAQ",
  "Questions buyers actually ask.": "바이어가 실제로 묻는 질문.",
  "Short answers, with the limits stated where they apply. If a question is missing, write it in the first email — it will be answered the same way.": "짧게 답하고, 해당되는 곳에는 한계를 밝혔습니다. 빠진 질문이 있으면 첫 메일로 보내 주십시오. 같은 방식으로 답하겠습니다.",
  "Does it change the coolant or its corrosion protection?": "냉각수나 부식 방지 성능을 바꾸나요?",
@@ -1942,7 +2070,7 @@ var BT_KO = {
  "What testing and documentation exist?": "어떤 시험과 문서가 있나요?",
  "How does a first order work?": "첫 주문은 어떻게 진행되나요?",
  "Evaluation units first — ten vehicles or one loop — with the protocol and the record sheet, at sample cost plus freight. If the data holds on your vehicles, terms follow: distribution, territory and exclusivity are agreed in writing after that review, not before it.": "먼저 평가용 샘플입니다. 차량 10대 또는 냉각 설비 1기에 프로토콜과 기록지를 함께 보내며, 비용은 샘플 원가에 운송비를 더한 수준입니다. 귀사 차량에서 데이터가 유지되면 그때 조건을 정합니다. 유통, 지역, 독점은 그 검토 이후에 서면으로 합의하며, 그 전에 정하지 않습니다.",
- "13 — Contact": "13 — 연락처",
+ "14 — Contact": "14 — 연락처",
  "Start with a sample and a protocol.": "샘플과 프로토콜에서 시작합니다.",
  "Single bottle in Korea": "국내 구매",
  "One 300 ml bottle for a passenger car — official store (biosStory) or domestic distributor (Smallplus), delivered within Korea.": "승용차 1대분 300 ml 1병. 공식 스토어(바이오스토리) 또는 국내 총판(스몰플러스)에서 국내 배송으로 받으실 수 있습니다.",
@@ -2077,7 +2205,11 @@ var BT_KO_ATTR = {
  "Test vehicle, front: FAW diesel truck with the plate 吉B·BC683 on the bumper": "시험 차량 전면: 범퍼에 吉B·BC683 번호판이 달린 FAW 디젤 트럭",
  "The same truck from the rear: flatbed tailgate marked 吉B·BC683 above the plate": "같은 차량의 후면: 번호판 위 적재함 후면에 吉B·BC683이 찍혀 있습니다",
  "Smoke test screen before dosing: 1.87, 1.88 and 1.53, opacity coefficient k 1.76 at 2,473 rpm": "투입 전 매연 시험 화면: 1.87, 1.88, 1.53, 불투광계수 k 1.76, 2,473 rpm",
- "Smoke test screen right after dosing: 1.37, 1.27 and 1.24, opacity coefficient k 1.29 at 2,475 rpm": "투입 직후 매연 시험 화면: 1.37, 1.27, 1.24, 불투광계수 k 1.29, 2,475 rpm"
+ "Smoke test screen right after dosing: 1.37, 1.27 and 1.24, opacity coefficient k 1.29 at 2,475 rpm": "투입 직후 매연 시험 화면: 1.37, 1.27, 1.24, 불투광계수 k 1.29, 2,475 rpm",
+ "First page of the India regional brief": "인도 권역별 브리프 첫 페이지",
+ "First page of the Southeast Asia regional brief": "동남아시아 권역별 브리프 첫 페이지",
+ "First page of the Middle East regional brief": "중동 권역별 브리프 첫 페이지",
+ "First page of the United States regional brief": "미국 권역별 브리프 첫 페이지"
 };
 var BT_META = {
  "title": "비즈탱크 · 매직카플러스 — 폐쇄형 열 시스템용 냉각수 첨가제",
