@@ -311,6 +311,8 @@ td strong{color:var(--ink);font-weight:600}
 .grp-lead{font-size:13.2px;line-height:1.68;color:var(--body);margin:0 0 6px;max-width:78ch}
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 6px}
 @media (max-width:640px){.shots{grid-template-columns:1fr}}
+.shots.shots-phone{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.shots.shots-phone{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .shots figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .shots img{display:block;width:100%;height:auto}
 .shots figcaption{padding:10px 13px 12px;font-size:11.6px;line-height:1.5;color:var(--body);font-family:var(--mono)}
@@ -1002,6 +1004,68 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <b>How to read these records.</b> Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.
       </div>
 
+      <h3 class="group-head">Hyundai Santa Fe diesel — October to December <span>MonsterGauge OBD2 app · one vehicle · seven trips</span></h3>
+      <p class="grp-lead">A Hyundai Santa Fe diesel in ordinary daily driving, logged by its owner in the MonsterGauge app through an OBD2 dongle. Four trips were recorded from 19 to 29 October 2025. One 300 ml bottle was added after the last of them, and three trips were recorded on 3 and 16 December 2025. Every value below is read from the app screen captured at the end of that trip: nothing is recalculated, and no percentage is derived from it.</p>
+      <div class="shots shots-phone">
+        <figure>
+          <img src="img/santafe-1910-trip.jpg" alt="MonsterGauge trip screen, 19 October: 65.8 km in 57 minutes, 18.0 km/L since engine start, coolant 85 °C" width="355" height="666" loading="lazy">
+          <figcaption><b>Before · 19 Oct 2025 — trip</b>65.8 km in 57 min · 18.0 km/L · coolant 85 °C</figcaption>
+        </figure>
+        <figure>
+          <img src="img/santafe-1910-sensors.jpg" alt="MonsterGauge sensor screen, 19 October: intake 24.8 °C, catalyst 175 °C, DPF 203 °C, soot 7.4 g, coolant 86 °C" width="355" height="666" loading="lazy">
+          <figcaption><b>Before · 19 Oct 2025 — sensors</b>Intake 24.8 °C · catalyst 175 °C / DPF 203 °C · soot 7.4 g · 10 km after regeneration</figcaption>
+        </figure>
+        <figure>
+          <img src="img/santafe-1612-trip.jpg" alt="MonsterGauge trip screen, 16 December: 66.6 km in 1 hour 1 minute, 22.1 km/L since engine start, coolant 82 °C" width="478" height="766" loading="lazy">
+          <figcaption><b>After · 16 Dec 2025 — trip</b>66.6 km in 1 h 01 min · 22.1 km/L · coolant 82 °C</figcaption>
+        </figure>
+        <figure>
+          <img src="img/santafe-1612-sensors.jpg" alt="MonsterGauge sensor screen, 16 December: intake 6.0 °C, catalyst 128 °C, DPF 142 °C, soot 3.9 g, coolant 83 °C" width="478" height="766" loading="lazy">
+          <figcaption><b>After · 16 Dec 2025 — sensors</b>Intake 6.0 °C · catalyst 128 °C / DPF 142 °C · soot 3.9 g · 83 km after regeneration</figcaption>
+        </figure>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col">Trip</th><th scope="col">Distance</th><th scope="col">Time</th><th scope="col">Economy since engine start</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">19 Oct 2025, evening</th><td>65.8 km</td><td>57 min</td><td>18.0 km/L</td></tr>
+            <tr><th scope="row">21 Oct 2025, morning</th><td>54.5 km</td><td>57 min</td><td>16.3 km/L</td></tr>
+            <tr><th scope="row">21 Oct 2025, afternoon</th><td>44.9 km</td><td>53 min</td><td>20.0 km/L</td></tr>
+            <tr><th scope="row">29 Oct 2025, afternoon</th><td>3.8 km</td><td>5 min</td><td>18.2 km/L</td></tr>
+            <tr><th scope="row">3 Dec 2025, evening</th><td>21.9 + 25.1 km</td><td>25 + 29 min</td><td>21.1 / 20.2 km/L</td></tr>
+            <tr><th scope="row">16 Dec 2025, afternoon</th><td>66.6 km</td><td>1 h 01 min</td><td>22.1 km/L</td></tr>
+          </tbody>
+          <caption>One row per trip, read from the app's trip screen. On 29 October the trip meter reset when the engine was switched off, so that row is a five-minute run shown for completeness, not a comparable trip.</caption>
+        </table>
+      </div>
+      <div class="table-scroll" style="margin-top:14px">
+        <table>
+          <thead>
+            <tr><th scope="col">Trip</th><th scope="col">Coolant</th><th scope="col">Intake</th><th scope="col">Catalyst</th><th scope="col">DPF</th><th scope="col">Soot collected</th><th scope="col">Since regeneration</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">19 Oct 2025, evening</th><td>85–86 °C</td><td>24.8 °C</td><td>175 °C</td><td>203 °C</td><td>7.4 g</td><td>10 km</td></tr>
+            <tr><th scope="row">21 Oct 2025, morning</th><td>85–86 °C</td><td>25.5 °C</td><td>194 °C</td><td>231 °C</td><td>2.7 g</td><td>12 km</td></tr>
+            <tr><th scope="row">21 Oct 2025, afternoon</th><td>88–89 °C</td><td>27.0 °C</td><td>194 °C</td><td>240 °C</td><td>7.0 g</td><td>70 km</td></tr>
+            <tr><th scope="row">29 Oct 2025, afternoon</th><td>84 °C</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><th scope="row">3 Dec 2025, evening</th><td>82–83 °C</td><td>6.0 °C</td><td>166 °C</td><td>189 °C</td><td>4.3 g</td><td>112 km</td></tr>
+            <tr><th scope="row">16 Dec 2025, afternoon</th><td>82–83 °C</td><td>6.0 °C</td><td>128 °C</td><td>142 °C</td><td>3.9 g</td><td>83 km</td></tr>
+          </tbody>
+          <caption>Read from the app's sensor screen at the same stop. Coolant is given as a range because the trip screen and the sensor screen, captured seconds apart, differ by a degree (85 and 86 °C on 19 October, 82 and 83 °C in December). The 29 October column is blank beyond coolant: no sensor screen was captured for that run.</caption>
+        </table>
+      </div>
+      <div class="note-box" style="margin-top:14px">
+        <b>The season, stated plainly.</b> Intake air temperature is the air going into the engine, so it follows the weather: 24.8–27.0 °C on the October trips, 6.0 °C on both December trips. That fall is the season, not the additive, and this record does not credit it to the product. Catalyst and DPF temperature follow load and exhaust flow as well, and easier winter running lowers them too. Coolant sat at 82–83 °C on all three December trips against 84–89 °C in October; cold air alone can account for part of that, so the shift is shown as it was recorded rather than split between the two causes.
+      </div>
+      <div class="note-box">
+        <b>The figure the season works against.</b> Fuel economy was 16.3–20.0 km/L on the four October trips and 20.2–22.1 km/L on the three December trips — same car, same app, same driver. Cold weather normally raises fuel use, through longer warm-up and winter fuel, so the December readings were taken in the less favourable season. The closest pair is 65.8 km in 57 minutes at 18.0 km/L on 19 October and 66.6 km in 1 h 01 min at 22.1 km/L on 16 December: similar distance, similar duration, average speeds 4 km/h apart. Two trips are still two trips.
+      </div>
+      <div class="note-box">
+        <b>Soot is a DPF state, not a rate.</b> The app reports soot mass held in the DPF at the moment of the reading, and the distance run since the last regeneration — 10 km behind the 7.4 g on 19 October, 112 km behind the 4.3 g on 3 December. Because that distance differs from trip to trip, these screens do not establish soot per kilometre; the 2.7 g at 12 km after regeneration on 21 October shows how far the value moves on its own. All figures come from the owner's app screens: there is no dynamometer, inspection bench or fuel-flow meter behind them.
+      </div>
+
       <h3 class="group-head">2018 — China, test bench <span>FAW diesel truck 吉B·BC683 · smoke and five-gas runs</span></h3>
       <p class="grp-lead">Two bench runs in China in 2018: a free-acceleration smoke test in November, and a five-gas analyser run on 22 October. The smoke test was run on the truck below — a FAW diesel truck registered 吉B·BC683 in Jilin, China. The screens are photographed as the instrument showed them, once before dosing and once immediately after.</p>
       <div class="shots">
@@ -1053,10 +1117,10 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       </div>
 
       <div class="dl-row reveal">
-        <a class="en-doc-link" href="files/MagicCarPlus_Measured_Facts_EN.pdf">Measured facts · 9 pages</a>
+        <a class="en-doc-link" href="files/MagicCarPlus_Measured_Facts_EN.pdf">Measured facts · 10 pages</a>
         <a class="en-doc-link" href="files/MagicCarPlus_Technical_Briefing_EN.pdf">Technical briefing · 6 pages</a>
         <a class="en-doc-link" href="files/MagicCarPlus_B2B_OnePager.pdf">B2B one-pager · 1 page</a>
-        <a class="ko-doc-link" href="files/MagicCarPlus_Measured_Facts_KO.pdf">Measured facts (Korean) · 9 pages</a>
+        <a class="ko-doc-link" href="files/MagicCarPlus_Measured_Facts_KO.pdf">Measured facts (Korean) · 10 pages</a>
         <a class="ko-doc-link" href="files/MagicCarPlus_Technical_Briefing_KO.pdf">Technical briefing (Korean) · 6 pages</a>
         <a class="ko-doc-link" href="files/MagicCarPlus_B2B_OnePager_KO.pdf">B2B one-pager (Korean) · 1 page</a>
         <a class="ko-doc-link" href="files/MagicCarPlus_Usage_Guide_KO.pdf">Usage guide (Korean) · 2 pages</a>
@@ -1374,7 +1438,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <a class="doc ko-doc" href="files/MagicCarPlus_Measured_Facts_KO.pdf">
           <div class="doc-img"><img src="img/doc-measured-ko.jpg" alt="First page of the Korean measured facts document" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
-            <b>Measured facts (Korean)</b><span>9 pages · Korean edition</span>
+            <b>Measured facts (Korean)</b><span>10 pages · Korean edition</span>
             <p>Every published measurement in Korean, each with the vehicle, the conditions, the instrument, the date and a link to the post.</p>
             <em>Open PDF ↗</em>
           </div>
@@ -1406,7 +1470,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <a class="doc en-doc reveal" href="files/MagicCarPlus_Measured_Facts_EN.pdf">
           <div class="doc-img"><img src="img/doc-measured.jpg" alt="First page of the measured facts document" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
-            <b>Measured facts</b><span>9 pages · with source links</span>
+            <b>Measured facts</b><span>10 pages · with source links</span>
             <p>Fourteen measured values, each with vehicle, conditions, instrument, date and a link to the published post, plus the 2018 China bench screens.</p>
             <em>Open PDF ↗</em>
           </div>
@@ -1831,7 +1895,7 @@ var BT_KO = {
  "One month of OBD2 logging": "1개월 OBD2 로깅",
  "Recorded in the same one-month log as the temperature and economy entries. The post does not define the soot item measured (cumulative soot mass, for example), so the difference is stated as it was published.": "온도·연비 항목과 같은 1개월 로그에 기록된 값입니다. 원문 글은 측정한 그을음 항목(예: 누적 그을음 질량)을 정의하지 않아, 차이를 게시된 그대로 적었습니다.",
  "How to read these records.": "이 기록을 읽는 방법.",
- "Measured facts · 9 pages": "실측 자료 · 9쪽",
+ "Measured facts · 10 pages": "실측 자료 · 10쪽",
  "Technical briefing · 6 pages": "기술 브리핑 · 6쪽",
  "B2B one-pager · 1 page": "B2B 원페이저 · 1쪽",
  "05 — Field voices": "05 — 현장 후기",
@@ -2005,7 +2069,7 @@ var BT_KO = {
  "Technical briefing (Korean) · 6 pages": "기술 브리핑 · 6쪽",
  "Comparison with IAT/OAT/HOAT, the thermal mechanism, scope and limits, dosing and the OBD2 protocol.": "IAT/OAT/HOAT 비교, 열적 메커니즘, 적용 범위와 한계, 투입량, OBD2 프로토콜.",
  "Measured facts": "실측 자료",
- "9 pages · with source links": "9쪽 · 출처 링크 포함",
+ "10 pages · with source links": "10쪽 · 출처 링크 포함",
  "Fourteen measured values, each with vehicle, conditions, instrument, date and a link to the published post, plus the 2018 China bench screens.": "측정값 14건에 차량·조건·계기·날짜와 원문 글 링크를 붙였고, 2018년 중국 시험 계측기 화면도 함께 실었습니다.",
  "Usage guide": "사용 가이드",
  "2 pages · for the workshop": "2쪽 · 정비소용",
@@ -2121,12 +2185,12 @@ var BT_KO = {
  "1 page · Korean edition": "1쪽 · 한국어판",
  "The product, the three core engineering points and what we are looking for, on one side, in Korean.": "제품과 세 가지 핵심 공학 포인트, 저희가 찾는 파트너를 한 장에 담은 한국어판입니다.",
  "Measured facts (Korean)": "실측 자료",
- "9 pages · Korean edition": "9쪽 · 한국어판",
+ "10 pages · Korean edition": "10쪽 · 한국어판",
  "Every published measurement in Korean, each with the vehicle, the conditions, the instrument, the date and a link to the post.": "공개된 실측 기록을 한글로 정리했습니다. 항목마다 차량·조건·계기·날짜와 원문 링크를 붙였습니다.",
  "Usage guide (Korean)": "사용 가이드",
  "2 pages · Korean edition": "2쪽 · 한국어판",
  "The workshop guide in Korean: dose by system, injection sequence, the pre-injection check and what the driver should expect.": "정비사를 위한 사용 가이드 한글판입니다. 계통별 용량, 주입 순서, 주입 전 점검, 운전자가 기대할 변화를 담았습니다.",
- "Measured facts (Korean) · 9 pages": "실측 자료 · 9쪽",
+ "Measured facts (Korean) · 10 pages": "실측 자료 · 10쪽",
  "B2B one-pager (Korean) · 1 page": "B2B 원페이저 · 1쪽",
  "Usage guide (Korean) · 2 pages": "사용 가이드 · 2쪽",
  "Published measurement records with vehicle, conditions, instrument and date; statutory vehicle-inspection results for three vehicles; an official dynamometer test in China in 2018 whose test-bench screens and readings are reproduced in the measured-data section. An MSDS in English and Korean exists for customs and transport documentation. We do not claim a certification we cannot produce on request.": "차량·조건·계기·날짜가 함께 있는 공개 측정 기록, 차량 3대의 법정 정기검사 결과, 그리고 2018년 중국 공인 다이나모 시험의 계측기 화면과 수치(실측 데이터 섹션에 수록). 통관·운송 서류용 영문·국문 MSDS가 있습니다. 요청받았을 때 제시할 수 없는 인증은 주장하지 않습니다.",
@@ -2175,6 +2239,46 @@ var BT_KO = {
  "2,473 rpm": "2,473 rpm",
  "2,475 rpm": "2,475 rpm",
  "Bench readings taken right after dosing, not after the four-to-eight-week evaluation described above, and the screens do not name the bench or the test protocol. The smoke test is the vehicle shown above: the instrument reports the opacity coefficient k (不透光系数) as the mean of three free-acceleration runs, at 2,473 rpm before dosing and 2,475 rpm right after. The five-gas run of 22 October 2018 is a separate date on a separate instrument, and its screen carries no vehicle identity. These are one vehicle's before-and-after instrument records, not a fleet result.": "투입 직후에 측정한 벤치 값이며, 위에서 설명한 4~8주 평가를 거친 값이 아닙니다. 화면에는 시험 벤치와 프로토콜 이름이 나오지 않습니다. 매연 시험은 위에 실린 차량이며, 계측기는 자유가속 3회의 평균을 불투광계수 k(不透光系数)로 표시합니다. 투입 전 2,473 rpm, 투입 직후 2,475 rpm이었습니다. 2018년 10월 22일의 5가스 시험은 날짜도 계측기도 다른 별개의 기록이고, 그 화면에는 차량 정보가 없습니다. 차량 1대의 전후 계측 기록이며 차량군 전체의 결과가 아닙니다.",
+ "Hyundai Santa Fe diesel — October to December": "현대 싼타페 디젤 — 10월에서 12월",
+ "MonsterGauge OBD2 app · one vehicle · seven trips": "몬스터게이지 OBD2 앱 · 차량 1대 · 주행 7회",
+ "A Hyundai Santa Fe diesel in ordinary daily driving, logged by its owner in the MonsterGauge app through an OBD2 dongle. Four trips were recorded from 19 to 29 October 2025. One 300 ml bottle was added after the last of them, and three trips were recorded on 3 and 16 December 2025. Every value below is read from the app screen captured at the end of that trip: nothing is recalculated, and no percentage is derived from it.": "일상 주행하는 현대 싼타페 디젤을 차주가 OBD2 동글과 몬스터게이지 앱으로 기록한 것입니다. 2025년 10월 19일부터 29일까지 네 번의 주행을 기록했고, 마지막 주행 뒤에 300 ml 한 병을 투입했으며, 12월 3일과 16일에 세 번의 주행을 기록했습니다. 아래 값은 모두 그 주행이 끝난 시점에 앱 화면에서 읽은 값이며, 다시 계산하거나 백분율로 바꾼 값은 없습니다.",
+ "Before · 19 Oct 2025 — trip": "투입 전 · 2025-10-19 — 주행",
+ "65.8 km in 57 min · 18.0 km/L · coolant 85 °C": "65.8 km · 57분 · 18.0 km/L · 냉각수 85 °C",
+ "Before · 19 Oct 2025 — sensors": "투입 전 · 2025-10-19 — 센서",
+ "Intake 24.8 °C · catalyst 175 °C / DPF 203 °C · soot 7.4 g · 10 km after regeneration": "흡기 24.8 °C · 촉매 175 °C / DPF 203 °C · 매연포집량 7.4 g · 재생 후 10 km",
+ "After · 16 Dec 2025 — trip": "투입 후 · 2025-12-16 — 주행",
+ "66.6 km in 1 h 01 min · 22.1 km/L · coolant 82 °C": "66.6 km · 1시간 01분 · 22.1 km/L · 냉각수 82 °C",
+ "After · 16 Dec 2025 — sensors": "투입 후 · 2025-12-16 — 센서",
+ "Intake 6.0 °C · catalyst 128 °C / DPF 142 °C · soot 3.9 g · 83 km after regeneration": "흡기 6.0 °C · 촉매 128 °C / DPF 142 °C · 매연포집량 3.9 g · 재생 후 83 km",
+ "Trip": "주행",
+ "Distance": "주행거리",
+ "Time": "주행시간",
+ "Economy since engine start": "시동 후 연비",
+ "19 Oct 2025, evening": "2025-10-19 저녁",
+ "21 Oct 2025, morning": "2025-10-21 오전",
+ "21 Oct 2025, afternoon": "2025-10-21 오후",
+ "29 Oct 2025, afternoon": "2025-10-29 오후",
+ "3 Dec 2025, evening": "2025-12-03 저녁",
+ "16 Dec 2025, afternoon": "2025-12-16 오후",
+ "57 min": "57분",
+ "53 min": "53분",
+ "5 min": "5분",
+ "25 + 29 min": "25 + 29분",
+ "1 h 01 min": "1시간 01분",
+ "One row per trip, read from the app's trip screen. On 29 October the trip meter reset when the engine was switched off, so that row is a five-minute run shown for completeness, not a comparable trip.": "주행 한 번이 한 행이며, 앱의 주행 화면에서 읽었습니다. 10월 29일은 시동을 끄면서 주행 기록계가 초기화되어, 그 행은 참고로만 실은 5분 주행이고 비교 대상은 아닙니다.",
+ "Coolant": "냉각수",
+ "Intake": "흡기",
+ "Catalyst": "촉매",
+ "DPF": "DPF",
+ "Soot collected": "매연포집량",
+ "Since regeneration": "재생 후 주행거리",
+ "Read from the app's sensor screen at the same stop. Coolant is given as a range because the trip screen and the sensor screen, captured seconds apart, differ by a degree (85 and 86 °C on 19 October, 82 and 83 °C in December). The 29 October column is blank beyond coolant: no sensor screen was captured for that run.": "같은 정차 시점의 앱 센서 화면에서 읽었습니다. 주행 화면과 센서 화면은 몇 초 차이로 촬영되어 냉각수가 1도 다르게 나오므로(10월 19일 85와 86 °C, 12월 82와 83 °C) 범위로 적었습니다. 10월 29일은 냉각수 외에는 비어 있습니다. 그 주행은 센서 화면을 촬영하지 않았습니다.",
+ "The season, stated plainly.": "계절 요인을 그대로 밝힙니다.",
+ "Intake air temperature is the air going into the engine, so it follows the weather: 24.8–27.0 °C on the October trips, 6.0 °C on both December trips. That fall is the season, not the additive, and this record does not credit it to the product. Catalyst and DPF temperature follow load and exhaust flow as well, and easier winter running lowers them too. Coolant sat at 82–83 °C on all three December trips against 84–89 °C in October; cold air alone can account for part of that, so the shift is shown as it was recorded rather than split between the two causes.": "흡기 온도는 엔진으로 들어가는 공기의 온도이므로 날씨를 그대로 따릅니다. 10월 주행에서는 24.8~27.0 °C, 12월 두 주행에서는 6.0 °C였습니다. 이 하강은 계절이지 첨가제의 효과가 아니며, 이 기록은 그 값을 제품 성과로 돌리지 않습니다. 촉매와 DPF 온도도 부하와 배기가스 유량을 따르므로 겨울의 가벼운 주행에서는 함께 낮아집니다. 냉각수는 10월 84~89 °C에서 12월 세 주행 모두 82~83 °C였습니다. 찬 공기만으로도 그 일부는 설명되므로, 이 이동은 기록된 그대로 보여주고 두 원인으로 나누지 않았습니다.",
+ "The figure the season works against.": "계절이 오히려 불리하게 작용하는 수치.",
+ "Fuel economy was 16.3–20.0 km/L on the four October trips and 20.2–22.1 km/L on the three December trips — same car, same app, same driver. Cold weather normally raises fuel use, through longer warm-up and winter fuel, so the December readings were taken in the less favourable season. The closest pair is 65.8 km in 57 minutes at 18.0 km/L on 19 October and 66.6 km in 1 h 01 min at 22.1 km/L on 16 December: similar distance, similar duration, average speeds 4 km/h apart. Two trips are still two trips.": "10월 네 번의 주행에서 연비는 16.3~20.0 km/L, 12월 세 번의 주행에서는 20.2~22.1 km/L였습니다. 같은 차, 같은 앱, 같은 운전자입니다. 추운 날씨는 예열 시간이 길어지고 겨울용 연료를 쓰기 때문에 연료 사용을 보통 늘리므로, 12월 값은 불리한 계절에 기록된 것입니다. 가장 비슷한 두 주행은 10월 19일 65.8 km·57분·18.0 km/L와 12월 16일 66.6 km·1시간 01분·22.1 km/L로, 거리와 시간이 비슷하고 평균 속도는 4 km/h 차이입니다. 그래도 두 번의 주행은 두 번의 주행일 뿐입니다.",
+ "Soot is a DPF state, not a rate.": "매연포집량은 DPF의 상태값이지 비율이 아닙니다.",
+ "The app reports soot mass held in the DPF at the moment of the reading, and the distance run since the last regeneration — 10 km behind the 7.4 g on 19 October, 112 km behind the 4.3 g on 3 December. Because that distance differs from trip to trip, these screens do not establish soot per kilometre; the 2.7 g at 12 km after regeneration on 21 October shows how far the value moves on its own. All figures come from the owner's app screens: there is no dynamometer, inspection bench or fuel-flow meter behind them.": "앱은 측정 시점에 DPF에 쌓여 있는 매연 질량과 마지막 재생 이후 주행거리를 함께 표시합니다. 10월 19일 7.4 g은 재생 후 10 km, 12월 3일 4.3 g은 재생 후 112 km 지점의 값입니다. 이 거리가 주행마다 다르므로 이 화면들만으로 km당 매연량을 구할 수는 없습니다. 10월 21일 오전의 재생 후 12 km에서 2.7 g이라는 값은 이 수치가 스스로 얼마나 움직이는지를 보여줍니다. 모든 값은 차주의 앱 화면에서 나온 것이며, 그 뒤에 다이나모나 검사 벤치, 연료 유량계는 없습니다.",
  "html:addr": "<b>제조·사무실</b>\n            비즈탱크 주식회사<br>\n            충청남도 아산시 탕정면 용머리길 16<br>\n            더 콜럼버스 지식산업센터 1차 504호<br>\n            대한민국"
 };
 var BT_KO_ATTR = {
@@ -2210,7 +2314,11 @@ var BT_KO_ATTR = {
  "First page of the India regional brief": "인도 권역별 브리프 첫 페이지",
  "First page of the Southeast Asia regional brief": "동남아시아 권역별 브리프 첫 페이지",
  "First page of the Middle East regional brief": "중동 권역별 브리프 첫 페이지",
- "First page of the United States regional brief": "미국 권역별 브리프 첫 페이지"
+ "First page of the United States regional brief": "미국 권역별 브리프 첫 페이지",
+ "MonsterGauge trip screen, 19 October: 65.8 km in 57 minutes, 18.0 km/L since engine start, coolant 85 °C": "몬스터게이지 주행 화면, 10월 19일: 65.8 km, 57분, 시동 후 연비 18.0 km/L, 냉각수 85 °C",
+ "MonsterGauge sensor screen, 19 October: intake 24.8 °C, catalyst 175 °C, DPF 203 °C, soot 7.4 g, coolant 86 °C": "몬스터게이지 센서 화면, 10월 19일: 흡기 24.8 °C, 촉매 175 °C, DPF 203 °C, 매연포집량 7.4 g, 냉각수 86 °C",
+ "MonsterGauge trip screen, 16 December: 66.6 km in 1 hour 1 minute, 22.1 km/L since engine start, coolant 82 °C": "몬스터게이지 주행 화면, 12월 16일: 66.6 km, 1시간 1분, 시동 후 연비 22.1 km/L, 냉각수 82 °C",
+ "MonsterGauge sensor screen, 16 December: intake 6.0 °C, catalyst 128 °C, DPF 142 °C, soot 3.9 g, coolant 83 °C": "몬스터게이지 센서 화면, 12월 16일: 흡기 6.0 °C, 촉매 128 °C, DPF 142 °C, 매연포집량 3.9 g, 냉각수 83 °C"
 };
 var BT_META = {
  "title": "비즈탱크 · 매직카플러스 — 폐쇄형 열 시스템용 냉각수 첨가제",
