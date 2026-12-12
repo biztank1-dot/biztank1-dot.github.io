@@ -895,7 +895,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <div class="record">
           <p class="record-val">0 <small>ppm</small> NOx</p>
           <p class="record-label">Limit 610 ppm</p>
-          <p class="record-meta">Grandeur petrol, 144,702 km, inspection.</p>
+          <p class="record-meta">Grandeur petrol, 144,702 km · NOx 3 → 0 ppm over 74,394 km.</p>
         </div>
         <div class="record">
           <p class="record-val">0 <small>%</small> smoke</p>
@@ -981,11 +981,11 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
       <div class="group-head reveal"><h3>Emissions and inspection</h3><span>Statutory vehicle inspection · 5 records</span></div>
       <div class="records">
         <article class="record reveal">
-          <p class="record-val">0 <small>ppm</small> NOx <small style="font-size:.6em;color:var(--muted)">limit 610</small></p>
-          <p class="record-label">Hyundai Grandeur, petrol</p>
-          <p class="record-meta">144,702 km at inspection. Recorded on a treated vehicle; no untreated baseline was published for this car.</p>
-          <dl class="record-facts"><dt>Method</dt><dd>Inspection bench</dd><dt>Date</dt><dd>2025-12-02</dd></dl>
-          <a class="record-src" href="https://www.linkedin.com/posts/hyungjun-kim-4026633a2_magiccarplus-nearzeroemissions-noxreduction-activity-7470760982332514304-xEiJ" target="_blank" rel="noopener">Source post ↗</a>
+          <p class="record-val">3 <small>→</small> 0 <small>ppm</small> NOx <small style="font-size:.6em;color:var(--muted)">limit 610</small></p>
+          <p class="record-label">Hyundai Grandeur, petrol — three inspections over 74,394 km</p>
+          <p class="record-meta">13 Jan 2021 · 70,308 km, before any additive: HC 13/19 ppm, NOx 3 ppm, λ 0.99. 19 Dec 2023 · 118,173 km (+47,865 km): HC 0/0 ppm, NOx 0 ppm, λ 1.0. 2 Dec 2025 · 144,702 km (+74,394 km): HC 4/4 ppm, NOx 0 ppm, λ 1.00. CO 0.0 % at all three.</p>
+          <dl class="record-facts"><dt>Method</dt><dd>Inspection bench</dd><dt>Dates</dt><dd>2021-01-13 · 2023-12-19 · 2025-12-02</dd><dt>Records</dt><dd>TS certificates, supplied by the owner</dd></dl>
+          <a class="record-src" href="https://www.linkedin.com/posts/hyungjun-kim-4026633a2_magiccarplus-nearzeroemissions-noxreduction-activity-7470760982332514304-xEiJ" target="_blank" rel="noopener">Source post, 2025 inspection ↗</a>
         </article>
         <article class="record reveal">
           <p class="record-val">4–9 <small>ppm</small> NOx <small style="font-size:.6em;color:var(--muted)">limit 850</small></p>
@@ -1017,8 +1017,12 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         </article>
       </div>
 
+      <div class="note-box reveal" style="border-left-color:var(--navy)">
+        <b>A baseline, and 74,394 km on.</b> The Grandeur was inspected on 13 January 2021 at 70,308 km, before any MagicCarPlus had been added, and read HC 13/19 ppm and NOx 3 ppm — above the bench's measurement floor. Inspected again 47,865 km and 74,394 km later, NOx read 0 ppm both times, CO 0.0 % throughout, and HC 0/0 ppm then 4/4 ppm. On this car the reading did not move back toward the limit as distance accumulated.
+      </div>
+
       <div class="note-box reveal">
-        <b>How to read these records.</b> Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.
+        <b>How to read these records.</b> Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline is held for the Grandeur (13 January 2021) and the SM6 (stock coolant), and for the other entries none is published, so no percentage is calculated there. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.
       </div>
 
       <h3 class="group-head">Hyundai Santa Fe diesel — October to December <span>MonsterGauge OBD2 app · one vehicle · seven trips</span></h3>
@@ -1873,7 +1877,7 @@ var BT_KO = {
  "Coolant under load, one month": "부하 상태 냉각수, 1개월",
  "OBD2 log, same driver, before and after dosing.": "OBD2 로그, 동일 운전자, 투입 전후.",
  "Limit 610 ppm": "기준 610 ppm",
- "Grandeur petrol, 144,702 km, inspection.": "그랜저 가솔린, 144,702 km, 정기검사.",
+ "Grandeur petrol, 144,702 km · NOx 3 → 0 ppm over 74,394 km.": "그랜저 가솔린, 144,702 km · 74,394 km 주행에서 NOx 3 → 0 ppm.",
  "smoke": "매연",
  "Limit 20%": "기준 20%",
  "Discovery Sport 2.0D, 99,288 km, inspection.": "디스커버리 스포츠 2.0D, 99,288 km, 정기검사.",
@@ -1912,10 +1916,16 @@ var BT_KO = {
  "Emissions and inspection": "배출가스와 정기검사",
  "Statutory vehicle inspection · 5 records": "법정 차량 검사 · 5건",
  "limit 610": "기준 610",
- "Hyundai Grandeur, petrol": "현대 그랜저, 가솔린",
- "144,702 km at inspection. Recorded on a treated vehicle; no untreated baseline was published for this car.": "검사 시 144,702 km. 첨가제를 투입한 차량의 기록이며, 이 차의 처리 전 기준값은 공개되지 않았습니다.",
+ "Hyundai Grandeur, petrol — three inspections over 74,394 km": "현대 그랜저, 가솔린 — 74,394 km에 걸친 검사 3회",
+ "13 Jan 2021 · 70,308 km, before any additive: HC 13/19 ppm, NOx 3 ppm, λ 0.99. 19 Dec 2023 · 118,173 km (+47,865 km): HC 0/0 ppm, NOx 0 ppm, λ 1.0. 2 Dec 2025 · 144,702 km (+74,394 km): HC 4/4 ppm, NOx 0 ppm, λ 1.00. CO 0.0 % at all three.": "2021년 1월 13일 · 70,308 km, 첨가제 투입 전: HC 13/19 ppm, NOx 3 ppm, λ 0.99. 2023년 12월 19일 · 118,173 km(+47,865 km): HC 0/0 ppm, NOx 0 ppm, λ 1.0. 2025년 12월 2일 · 144,702 km(+74,394 km): HC 4/4 ppm, NOx 0 ppm, λ 1.00. 세 검사 모두 CO 0.0 %.",
  "Method": "방법",
  "Inspection bench": "검사 장비",
+ "Dates": "검사일",
+ "Records": "근거 자료",
+ "TS certificates, supplied by the owner": "TS 검사 성적서, 차주 제공",
+ "Source post, 2025 inspection ↗": "원문 글, 2025년 검사 ↗",
+ "A baseline, and 74,394 km on.": "기준값, 그리고 그 뒤 74,394 km.",
+ "The Grandeur was inspected on 13 January 2021 at 70,308 km, before any MagicCarPlus had been added, and read HC 13/19 ppm and NOx 3 ppm — above the bench's measurement floor. Inspected again 47,865 km and 74,394 km later, NOx read 0 ppm both times, CO 0.0 % throughout, and HC 0/0 ppm then 4/4 ppm. On this car the reading did not move back toward the limit as distance accumulated.": "그랜저는 2021년 1월 13일 70,308 km에서 매직카플러스를 넣기 전에 검사받아 HC 13/19 ppm, NOx 3 ppm이 나왔습니다. 검사 장비의 측정 하한보다 높은 값입니다. 그 뒤 47,865 km와 74,394 km를 더 주행한 시점의 검사에서 NOx는 두 번 모두 0 ppm, CO는 계속 0.0 %, HC는 0/0 ppm 다음 4/4 ppm이었습니다. 이 차에서는 주행거리가 쌓여도 값이 기준 쪽으로 되돌아가지 않았습니다.",
  "limit 850": "기준 850",
  "Kia Forte 1.6 GDI": "기아 포르테 1.6 GDI",
  "Odometer: 178,103 km at the statutory inspection (4 June 2026); 178,617 km in the dash log eleven days later (15 June 2026). Same vehicle, different dates.": "주행거리: 법정 검사 시 178,103 km(2026년 6월 4일), 11일 뒤 계기판 기록에서는 178,617 km(2026년 6월 15일). 같은 차량, 다른 날짜입니다.",
@@ -2266,7 +2276,7 @@ var BT_KO = {
  "See measured data": "측정 데이터 보기",
  "It does not seal a leak, clean a blocked core, change the freeze point or stand in for glycol. Every exclusion and repair-first case is listed once, in 06 Applications.": "누수를 막거나, 막힌 코어를 뚫거나, 어는점을 바꾸거나, 글리콜을 대신하지 않습니다. 적용하지 않는 경우와 먼저 수리해야 하는 경우는 06 적용 분야에 한 번만 정리해 두었습니다.",
  "Class descriptions follow the design intent of each coolant category.": "각 열 구분은 해당 냉각수 계열의 설계 의도를 설명한 것입니다.",
- "Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline was published for some entries only, and where none exists no percentage is calculated. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.": "검사 결과는 검사 시점에 첨가제가 들어 있던 차량의 값입니다. 처리 전 기준값은 일부 항목만 공개되어 있고, 없는 항목에는 백분율을 계산하지 않았습니다. OBD2 연비는 엔진 제어 장치가 계산하는 값으로 부하, 외기 온도, 에어컨, 타이어 압력에 따라 달라지므로 같은 조건끼리 비교해야 합니다. 냉각수 온도는 제어계의 출력값이므로 단일 수치가 아니라 부하 상태의 최고값과 안정성을 봐야 합니다. 한 번의 주행은 일화이고, 4~8주가 데이터입니다.",
+ "Inspection results were taken on treated vehicles at the time of inspection; a before-treatment baseline is held for the Grandeur (13 January 2021) and the SM6 (stock coolant), and for the other entries none is published, so no percentage is calculated there. Fuel economy read from OBD2 is computed by the engine control unit and moves with load, ambient temperature, air conditioning and tyre pressure — compare like with like. Coolant temperature is a control-loop output: read peak and stability under load, not a single figure. One trip is an anecdote; four to eight weeks is data.": "검사 결과는 검사 시점에 첨가제가 들어 있던 차량의 값입니다. 처리 전 기준값은 그랜저(2021년 1월 13일)와 SM6(순정 냉각수)에 있고, 나머지 항목에는 공개된 값이 없어 백분율을 계산하지 않았습니다. OBD2 연비는 엔진 제어 장치가 계산하는 값으로 부하, 외기 온도, 에어컨, 타이어 압력에 따라 달라지므로 같은 조건끼리 비교해야 합니다. 냉각수 온도는 제어계의 출력값이므로 단일 수치가 아니라 부하 상태의 최고값과 안정성을 봐야 합니다. 한 번의 주행은 일화이고, 4~8주가 데이터입니다.",
  "The principle is the same in a passenger car, a 40-tonne truck and a building chiller: heat has to cross from metal into fluid. What changes is the volume, the duty cycle and how the result is measured — so the dose and the pilot are set per system, not per bottle. For an industrial loop the case rests on the same fluid physics and on pilot design, not yet on a published loop trial; that is why any industrial engagement starts with a metered pilot.": "승용차든 40톤 트럭이든 건물 칠러든 원리는 같습니다. 열이 금속에서 유체로 건너가야 합니다. 달라지는 것은 용량과 운전 조건, 결과를 측정하는 방식입니다. 그래서 투입량과 파일럿은 병 단위가 아니라 설비 단위로 정합니다. 산업용 냉각 설비는 같은 유체 물리와 파일럿 설계에 근거하며, 아직 공개된 루프 실증 결과는 없습니다. 그래서 산업용은 언제나 계량된 파일럿으로 시작합니다.",
  "Performance, fuel-economy and emission results vary with vehicle condition, duty cycle, ambient conditions and the baseline coolant; values on this site are stated as measured or observed under the conditions noted and are not a guarantee for another vehicle or system. Driver quotations are customers' statements, not measurements. Claims and labelling are subject to the regulation of each market.": "성능, 연비, 배출가스 결과는 차량 상태, 운전 조건, 외기 환경, 기존 냉각수에 따라 달라집니다. 이 사이트의 값은 명시된 조건에서 측정·관찰한 값이며 다른 차량이나 설비에 대한 보증이 아닙니다. 운전자 인용은 고객의 진술이며 측정값이 아닙니다. 표시와 문구는 각 시장의 규정을 따릅니다.",
  "FAW diesel truck 吉B·BC683 · smoke and five-gas runs": "FAW 디젤 트럭 吉B·BC683 · 매연·5가스 시험",
