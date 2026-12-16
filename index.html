@@ -415,7 +415,8 @@ td strong{color:var(--ink);font-weight:600}
 .doc:hover{text-decoration:none;border-color:var(--line-2);box-shadow:0 16px 34px -26px rgba(10,26,42,.55)}
 .doc-img{display:block;background:var(--soft);border-bottom:1px solid var(--line);padding:12px 12px 0;text-align:center}
 .doc-img img{display:block;width:100%;max-width:190px;margin:0 auto;border:1px solid var(--line);border-bottom:0;border-radius:4px 4px 0 0}
-/* landscape documents (tri-fold leaflet): fill the card width instead of the 190px portrait column */
+/* landscape documents (tri-fold leaflet): fill the card width instead of the 190px portrait column, and start lower so the card bodies line up with their portrait neighbours */
+.doc-img.land{padding-top:38px}
 .doc-img.land img{max-width:100%}
 .doc-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
 .doc-body b{font-size:14.2px;color:var(--ink);letter-spacing:-.01em}
