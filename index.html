@@ -430,6 +430,9 @@ td strong{color:var(--ink);font-weight:600}
 .docs .doc-wide .doc-img{flex:0 0 210px;display:flex;align-items:center;justify-content:center;padding:18px;border-bottom:0;border-right:1px solid var(--line)}
 .docs .doc-wide .doc-img img{max-width:158px;border:1px solid var(--line);border-radius:4px}
 .docs .doc-wide .doc-body{padding:20px 24px 20px}
+/* short feature row (working-principle guide): centre the text block against the cover so a short card body sits even */
+.docs .doc-wide.fit .doc-body{justify-content:center}
+.docs .doc-wide.fit .doc-body em{margin-top:14px;padding-top:0}
 }
 
 /* Korean-edition document card and inline link (shown only on the Korean page) */
@@ -1477,11 +1480,11 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
-        <a class="doc ko-doc doc-wide" href="files/MagicCarPlus_Working_Principle_Brochure_KO.pdf">
+        <a class="doc ko-doc doc-wide fit" href="files/MagicCarPlus_Working_Principle_Brochure_KO.pdf">
           <div class="doc-img"><img src="img/doc-working-principle-ko.jpg" alt="First page of the Korean working principle guide" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
             <b>Working principle guide (Korean)</b><span>9 pages · Parts 1–13, revised December 2026</span>
-            <p>Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, in Korean.</p>
+            <p>The thirteen-part technical series in one volume, in Korean: what the product acts on and what it does not, boundary-layer heat transfer where hot spots form, the pH 7 ionic structure and its dispersion stability, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the measured records with their vehicles and conditions, the difference from particle and surfactant additives, and the three stages of change across mileage up to long-term retention.</p>
             <em>Open PDF ↗</em>
           </div>
         </a>
@@ -1533,11 +1536,11 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
-        <a class="doc en-doc doc-wide" href="files/MagicCarPlus_Working_Principle_Brochure_EN.pdf">
+        <a class="doc en-doc doc-wide fit" href="files/MagicCarPlus_Working_Principle_Brochure_EN.pdf">
           <div class="doc-img"><img src="img/doc-working-principle.jpg" alt="First page of the working principle guide" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
             <b>Working principle guide</b><span>9 pages · Parts 1–13, revised December 2026</span>
-            <p>Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, with the limit of each claim stated where it stands.</p>
+            <p>The thirteen-part technical series in one volume: what the product acts on and what it does not, boundary-layer heat transfer where hot spots form, the pH 7 ionic structure and its dispersion stability, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the measured records with their vehicles and conditions, the difference from particle and surfactant additives, and the three stages of change across mileage up to long-term retention — with the limit of each claim stated where it stands.</p>
             <em>Open PDF ↗</em>
           </div>
         </a>
@@ -2220,10 +2223,10 @@ var BT_KO = {
  "Tri-fold leaflet · 2 pages": "3단 리플렛 · 2쪽",
  "Working principle guide (Korean)": "작동원리 브로슈어",
  "9 pages · Parts 1–13, revised December 2026": "9쪽 · 1~13편 개정판(2026.12)",
- "Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, in Korean.": "핫스팟이 생기는 금속–냉각수 경계층의 열전달, pH 7 이온 구조, 냉각수 계면에서 ECU 점화·연료 분사 보정까지 이어지는 세 단계 경로, 주행거리에 따라 나타나는 변화의 세 단계, 실측 기록, 기존 첨가제 방식과의 차이를 1~13편 기술 원고 한 권으로 정리한 한국어판입니다.",
+ "The thirteen-part technical series in one volume, in Korean: what the product acts on and what it does not, boundary-layer heat transfer where hot spots form, the pH 7 ionic structure and its dispersion stability, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the measured records with their vehicles and conditions, the difference from particle and surfactant additives, and the three stages of change across mileage up to long-term retention.": "1~13편 기술 원고를 한 권으로 묶은 한국어판입니다. 무엇에 작용하고 무엇에 작용하지 않는지, 핫스팟이 생기는 금속–냉각수 경계층의 열전달, pH 7 이온 구조와 분산 안정성, 냉각수 계면에서 점화 시점·연료 분사 보정까지 이어지는 세 단계 경로, 차량과 조건을 밝힌 실측 기록, 분말형·계면활성제 첨가제와의 차이, 주행거리에 따라 나타나는 변화의 세 단계를 담았습니다.",
  "Working principle guide · 9 pages": "작동원리 브로슈어 · 9쪽",
  "Working principle guide": "작동원리 브로슈어",
- "Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, with the limit of each claim stated where it stands.": "핫스팟이 생기는 금속–냉각수 경계층의 열전달, pH 7 이온 구조, 냉각수 계면에서 점화 시점·연료 분사 보정까지 이어지는 세 단계 경로, 주행거리에 따라 나타나는 변화의 세 단계, 실측 기록, 기존 첨가제 방식과의 차이를 1~13편 기술 원고 한 권으로 정리했습니다. 각 주장의 범위는 서술한 자리에서 함께 밝혔습니다.",
+ "The thirteen-part technical series in one volume: what the product acts on and what it does not, boundary-layer heat transfer where hot spots form, the pH 7 ionic structure and its dispersion stability, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the measured records with their vehicles and conditions, the difference from particle and surfactant additives, and the three stages of change across mileage up to long-term retention — with the limit of each claim stated where it stands.": "1~13편 기술 원고를 한 권으로 묶었습니다. 무엇에 작용하고 무엇에 작용하지 않는지, 핫스팟이 생기는 금속–냉각수 경계층의 열전달, pH 7 이온 구조와 분산 안정성, 냉각수 계면에서 ECU 점화·연료 분사 보정까지 이어지는 세 단계 경로, 차량과 조건을 밝힌 실측 기록, 분말형·계면활성제 첨가제와의 차이, 주행거리에 따라 나타나는 변화의 세 단계를 담았습니다. 각 주장의 범위는 서술한 자리에서 함께 밝혔습니다.",
  "Sources.": "출처.",
  "The measurement records and driver statements quoted on this page were published on the manufacturer's public blog": "이 페이지에 인용된 측정 기록과 운전자 후기는 다음 두 곳에 게시되었습니다. 제조사 공개 블로그",
  "and on the founder's": "그리고 창업자의",
