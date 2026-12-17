@@ -423,7 +423,7 @@ td strong{color:var(--ink);font-weight:600}
 .doc-body span{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:4px}
 .doc-body p{font-size:12.6px;line-height:1.55;color:var(--body);margin-top:10px}
 .doc-body em{margin-top:auto;padding-top:12px;font-style:normal;font-size:12px;color:var(--accent);font-weight:600}
-/* third-party laboratory report: full-width row above the document grid, shown on both language pages */
+/* full-width row in the document grid: the third-party laboratory report and the working-principle guide, shown on both language pages */
 .docs .doc-wide{grid-column:1/-1}
 @media (min-width:641px){
 .docs .doc-wide{flex-direction:row;align-items:stretch}
@@ -1165,6 +1165,7 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <a href="files/MagicCarPlus_B2B_OnePager.pdf">B2B one-pager · 1 page</a>
         <a href="files/MagicCarPlus_Brochure_EN.pdf">Brochure · 10 pages</a>
         <a href="files/MagicCarPlus_Leaflet_Trifold_EN.pdf">Tri-fold leaflet · 2 pages</a>
+        <a href="files/MagicCarPlus_Working_Principle_Brochure_EN.pdf">Working principle guide · 9 pages</a>
       </div>
 
       <figure class="banner banner-sub reveal">
@@ -1476,6 +1477,14 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
             <em>Open PDF ↗</em>
           </div>
         </a>
+        <a class="doc ko-doc doc-wide" href="files/MagicCarPlus_Working_Principle_Brochure_KO.pdf">
+          <div class="doc-img"><img src="img/doc-working-principle-ko.jpg" alt="First page of the Korean working principle guide" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>Working principle guide (Korean)</b><span>9 pages · Parts 1–13, revised December 2026</span>
+            <p>Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, in Korean.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
         <a class="doc ko-doc" href="files/MagicCarPlus_B2B_OnePager_KO.pdf">
           <div class="doc-img"><img src="img/doc-onepager-ko.jpg" alt="First page of the Korean B2B one-pager" width="520" height="735" loading="lazy"></div>
           <div class="doc-body">
@@ -1521,6 +1530,14 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
           <div class="doc-body">
             <b>Tri-fold leaflet (Korean)</b><span>2 pages · Korean edition</span>
             <p>The tri-fold leaflet in Korean, for a Korean counter or a workshop visit.</p>
+            <em>Open PDF ↗</em>
+          </div>
+        </a>
+        <a class="doc en-doc doc-wide" href="files/MagicCarPlus_Working_Principle_Brochure_EN.pdf">
+          <div class="doc-img"><img src="img/doc-working-principle.jpg" alt="First page of the working principle guide" width="520" height="735" loading="lazy"></div>
+          <div class="doc-body">
+            <b>Working principle guide</b><span>9 pages · Parts 1–13, revised December 2026</span>
+            <p>Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, with the limit of each claim stated where it stands.</p>
             <em>Open PDF ↗</em>
           </div>
         </a>
@@ -2170,7 +2187,7 @@ var BT_KO = {
  "Evaluations and pilots are arranged directly from here.": "평가와 파일럿은 이곳에서 직접 진행합니다.",
  "11 — Documents": "11 — 문서",
  "The files behind this page.": "이 페이지의 근거 문서.",
- "Everything on this page is also available as a document a buyer can forward internally, print, or hand to a workshop. All are English, all carry the same conditions and the same limits as the page.": "이 페이지의 모든 내용은 내부 공유, 인쇄, 정비소 전달에 쓸 수 있는 문서로도 제공됩니다. 한국어 화면에서는 한국어 문서 6종(원페이저·기술 브리핑·실측 자료·사용 가이드·브로슈어·3단 리플렛)이 이 페이지와 같은 조건과 같은 한계를 담고 있습니다.",
+ "Everything on this page is also available as a document a buyer can forward internally, print, or hand to a workshop. All are English, all carry the same conditions and the same limits as the page.": "이 페이지의 모든 내용은 내부 공유, 인쇄, 정비소 전달에 쓸 수 있는 문서로도 제공됩니다. 한국어 화면에서는 한국어 문서 7종(원페이저·기술 브리핑·실측 자료·사용 가이드·브로슈어·3단 리플렛·작동원리 브로슈어)이 이 페이지와 같은 조건과 같은 한계를 담고 있습니다.",
  "B2B one-pager": "B2B 원페이저",
  "1 page · for a first approach": "1쪽 · 첫 접촉용",
  "The product, the three core engineering points and what we are looking for, on one side.": "제품, 세 가지 핵심 공학 포인트, 저희가 찾는 파트너를 한 장에 담았습니다.",
@@ -2201,6 +2218,12 @@ var BT_KO = {
  "The tri-fold leaflet in Korean, for a Korean counter or a workshop visit.": "국내 정비소 카운터나 상담 자리에 놓을 수 있는 한국어판 3단 리플렛입니다.",
  "Brochure · 10 pages": "브로슈어 · 10쪽",
  "Tri-fold leaflet · 2 pages": "3단 리플렛 · 2쪽",
+ "Working principle guide (Korean)": "작동원리 브로슈어",
+ "9 pages · Parts 1–13, revised December 2026": "9쪽 · 1~13편 개정판(2026.12)",
+ "Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, in Korean.": "핫스팟이 생기는 금속–냉각수 경계층의 열전달, pH 7 이온 구조, 냉각수 계면에서 ECU 점화·연료 분사 보정까지 이어지는 세 단계 경로, 주행거리에 따라 나타나는 변화의 세 단계, 실측 기록, 기존 첨가제 방식과의 차이를 1~13편 기술 원고 한 권으로 정리한 한국어판입니다.",
+ "Working principle guide · 9 pages": "작동원리 브로슈어 · 9쪽",
+ "Working principle guide": "작동원리 브로슈어",
+ "Boundary-layer heat transfer where hot spots form, the pH 7 ionic structure, the three indirect steps from the water jacket to ECU ignition and fuel-trim correction, the three stages of change across mileage, the measured records, and the difference from existing additive types — the thirteen-part technical series in one volume, with the limit of each claim stated where it stands.": "핫스팟이 생기는 금속–냉각수 경계층의 열전달, pH 7 이온 구조, 냉각수 계면에서 점화 시점·연료 분사 보정까지 이어지는 세 단계 경로, 주행거리에 따라 나타나는 변화의 세 단계, 실측 기록, 기존 첨가제 방식과의 차이를 1~13편 기술 원고 한 권으로 정리했습니다. 각 주장의 범위는 서술한 자리에서 함께 밝혔습니다.",
  "Sources.": "출처.",
  "The measurement records and driver statements quoted on this page were published on the manufacturer's public blog": "이 페이지에 인용된 측정 기록과 운전자 후기는 다음 두 곳에 게시되었습니다. 제조사 공개 블로그",
  "and on the founder's": "그리고 창업자의",
@@ -2407,7 +2430,7 @@ var BT_KO = {
  "6 pages · Report 022410-C67987A": "6쪽 · Report 022410-C67987A",
  "Heavy-metals and semi-volatile organics test report from an ISO/IEC 17025 accredited laboratory (Michelson Laboratories, Inc., Commerce, CA): metals by EPA 200.7, mercury by EPA 245.1 MOD, lead and zinc by AOAC 984.27, and semi-volatile organics by EPA 8270C (GC/MS), on a MAGIC CAR PLUS liquid sample. The sample is from the early (2010) formulation, before the 2012–2016 raw-material overhaul, so it is not a test of the current third-generation blend. Seventeen metals and some sixty semi-volatile compounds were analysed; the individual results are in the report as scanned. Submitted by Three Castle Inc. (Irvine, CA), the US distribution company at the time. Page 5 is the 8270C QC recovery sheet exactly as it appears in the scan, under the sample ID \"Magic Car Wash\". A laboratory test report, not an EPA registration or approval.": "ISO/IEC 17025 공인시험기관(Michelson Laboratories, Inc., 미국 캘리포니아 커머스)이 MAGIC CAR PLUS 액상 시료로 EPA 200.7(금속), EPA 245.1 MOD(수은), AOAC 984.27(납·아연), EPA 8270C(GC/MS, 반휘발성 유기화합물) 시험을 수행한 중금속·유기화합물 시험 성적서입니다. 이 시료는 2012~2016년 원료 전면 교체 이전의 초기 배합(2010) 샘플이며, 현행 3세대 배합의 시험이 아닙니다. 금속 17종과 반휘발성 유기화합물 60여 종을 분석했으며, 개별 결과는 스캔본에 실린 그대로입니다. 의뢰사는 당시 미국 유통법인 Three Castle Inc.(캘리포니아 어바인)입니다. 5쪽은 스캔본에 실린 그대로의 8270C QC 회수율 페이지이며 시료 ID는 \"Magic Car Wash\"입니다. 시험기관 성적서이며 EPA 등록이나 승인을 뜻하지 않습니다.",
  "In March 2010 a US laboratory accredited to ISO/IEC 17025 (Michelson Laboratories, Commerce CA) issued a metals and SVOC test report on an early-formulation (2010) MAGIC CAR PLUS sample to EPA Methods 200.7, 245.1 and 8270C — Report 022410-C67987A.": "2010년 3월에는 미국의 ISO/IEC 17025 공인시험기관(Michelson Laboratories, 캘리포니아 커머스)이 MAGIC CAR PLUS 초기 배합(2010) 샘플로 EPA 200.7 · 245.1 · 8270C 시험법에 따른 중금속·SVOC 시험을 마치고 성적서(Report 022410-C67987A)를 발행했습니다.",
- "html:doclinks-data": "<a href=\"files/MagicCarPlus_Measured_Facts_KO.pdf\">실측 자료 · 11쪽</a> <a href=\"files/MagicCarPlus_Technical_Briefing_KO.pdf\">기술 브리핑 · 6쪽</a> <a href=\"files/MagicCarPlus_B2B_OnePager_KO.pdf\">B2B 원페이저 · 1쪽</a> <a href=\"files/MagicCarPlus_Usage_Guide_KO.pdf\">사용 가이드 · 2쪽</a> <a href=\"files/MagicCarPlus_Brochure_KO.pdf\">브로슈어 · 10쪽</a> <a href=\"files/MagicCarPlus_Leaflet_Trifold_KO.pdf\">3단 리플렛 · 2쪽</a>",
+ "html:doclinks-data": "<a href=\"files/MagicCarPlus_Measured_Facts_KO.pdf\">실측 자료 · 11쪽</a> <a href=\"files/MagicCarPlus_Technical_Briefing_KO.pdf\">기술 브리핑 · 6쪽</a> <a href=\"files/MagicCarPlus_B2B_OnePager_KO.pdf\">B2B 원페이저 · 1쪽</a> <a href=\"files/MagicCarPlus_Usage_Guide_KO.pdf\">사용 가이드 · 2쪽</a> <a href=\"files/MagicCarPlus_Brochure_KO.pdf\">브로슈어 · 10쪽</a> <a href=\"files/MagicCarPlus_Leaflet_Trifold_KO.pdf\">3단 리플렛 · 2쪽</a> <a href=\"files/MagicCarPlus_Working_Principle_Brochure_KO.pdf\">작동원리 브로슈어 · 9쪽</a>",
  "The petrol car — front": "가솔린 승용차 — 전면",
  "Nanjing MG 7 1.8T petrol · plate masked · Jilin, China": "南京名爵 MG 7 1.8T 가솔린 · 번호판 가림 · 중국 지린성",
  "The same car — rear": "같은 차량 — 후면",
@@ -2456,7 +2479,9 @@ var BT_KO_ATTR = {
  "First page of the Magic Car Plus tri-fold leaflet": "매직카플러스 3단 리플렛 첫 페이지",
  "First page of the Korean tri-fold leaflet": "한국어판 3단 리플렛 첫 페이지",
  "Petrol car front: a grey Nanjing MG 7 1.8T sedan standing in the test bay, the plate on its bumper masked": "가솔린 승용차 전면: 시험장에 선 회색 南京名爵 MG 7 1.8T, 범퍼의 번호판은 가렸습니다",
- "The same car from the rear: 南京名爵 and MG 7 badges either side of the plate, the plate masked": "같은 차량의 후면: 번호판 양옆의 南京名爵·MG 7 배지, 번호판은 가렸습니다"
+ "The same car from the rear: 南京名爵 and MG 7 badges either side of the plate, the plate masked": "같은 차량의 후면: 번호판 양옆의 南京名爵·MG 7 배지, 번호판은 가렸습니다",
+ "First page of the Korean working principle guide": "작동원리 브로슈어 한국어판 첫 페이지",
+ "First page of the working principle guide": "작동원리 브로슈어 영문판 첫 페이지"
 };
 var BT_META = {
  "title": "비즈탱크 · 매직카플러스 — 폐쇄형 열 시스템용 냉각수 첨가제",
