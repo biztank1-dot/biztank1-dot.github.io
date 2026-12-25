@@ -331,6 +331,10 @@ td strong{color:var(--ink);font-weight:600}
 .bf figcaption{margin-top:10px;font-size:12.4px;line-height:1.62;color:var(--muted)}
 .note-box{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:16px 20px;font-size:12.8px;line-height:1.62;color:var(--body);margin-top:22px}
 .note-box b{color:var(--ink)}
+.proto-intro{max-width:860px;margin-top:0;margin-bottom:clamp(20px,2.8vw,30px);padding:22px 24px;font-size:13.6px;line-height:1.68}
+.proto-intro h3{font-size:clamp(1.06rem,1.5vw,1.22rem);margin-bottom:12px}
+.proto-intro p+p{margin-top:10px}
+html[lang="ko"] .proto-intro{line-height:1.78}
 .dl-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .dl-row a{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:9px 15px;border:1px solid var(--line-2);border-radius:8px;color:var(--ink);background:#fff;font-weight:500}
 .dl-row a:hover{border-color:var(--ink);text-decoration:none}
@@ -1351,6 +1355,13 @@ html[lang="ko"] .ko-retail.ko-retail-dark{border-color:rgba(255,255,255,.2);back
         <span class="sec-num">08 — Verify it yourself</span>
         <h2>The protocol is the product's real test.</h2>
         <p class="lede">A coolant additive is only worth a partner's attention if it survives that partner's own measurement. Everything here uses equipment a fleet already owns: an OBD2 scanner and a fixed route.</p>
+      </div>
+
+      <div class="note-box reveal proto-intro" style="border-left-color:var(--navy)">
+        <h3>Don’t take our word for it. Read your own car.</h3>
+        <p>Coolant degradation, hot spots and cavitation happen where no driver can see them. That is why coolant is rarely thought about until something goes wrong.</p>
+        <p>For years, finding out whether a product worked meant waiting for a carmaker or a public agency to say so. Today, an OBD2 scanner and a phone app let you follow coolant temperature and estimated fuel economy on your own vehicle, before and after.</p>
+        <p>OBD2 does not show hot spots directly, and one trip proves nothing. Same route, similar conditions, several weeks of records: that is a fair test. The protocol below shows how.</p>
       </div>
 
       <div class="grid g2" style="align-items:start">
@@ -2439,6 +2450,10 @@ var BT_KO = {
  "Nanjing MG 7 1.8T petrol · plate masked · Jilin, China": "南京名爵 MG 7 1.8T 가솔린 · 번호판 가림 · 중국 지린성",
  "The same car — rear": "같은 차량 — 후면",
  "南京名爵 · MG 7 · 1.8T badges, plate masked": "南京名爵 · MG 7 · 1.8T 배지, 번호판 가림",
+ "Don’t take our word for it. Read your own car.": "믿어 달라고 하지 않습니다. 내 차로 확인하세요.",
+ "Coolant degradation, hot spots and cavitation happen where no driver can see them. That is why coolant is rarely thought about until something goes wrong.": "냉각수 열화와 핫스팟, 캐비테이션은 운전자가 볼 수 없는 곳에서 일어납니다. 그래서 문제가 생기기 전까지는 냉각수를 떠올릴 일이 거의 없습니다.",
+ "For years, finding out whether a product worked meant waiting for a carmaker or a public agency to say so. Today, an OBD2 scanner and a phone app let you follow coolant temperature and estimated fuel economy on your own vehicle, before and after.": "예전에는 제품이 효과가 있는지 알려면 완성차 업체나 공공기관의 확인을 기다려야 했습니다. 이제는 OBD2 스캐너와 휴대폰 앱으로 내 차의 냉각수 온도와 연비 추정치를 사용 전후로 살펴볼 수 있습니다.",
+ "OBD2 does not show hot spots directly, and one trip proves nothing. Same route, similar conditions, several weeks of records: that is a fair test. The protocol below shows how.": "OBD2가 핫스팟을 직접 보여 주지는 않으며, 한 번의 주행으로 결론을 낼 수도 없습니다. 같은 길, 비슷한 조건, 몇 주간의 기록이 있어야 공정한 시험입니다. 방법은 아래 절차에 있습니다.",
  "html:addr": "<b>제조·사무실</b>\n            비즈탱크 주식회사<br>\n            충청남도 아산시 탕정면 용머리길 16<br>\n            더 콜럼버스 지식산업센터 1차 504호<br>\n            대한민국"
 };
 var BT_KO_ATTR = {
